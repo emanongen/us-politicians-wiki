@@ -1,0 +1,36 @@
+gender,count,gender_qid,genderLabel
+http://www.wikidata.org/entity/Q6581097,585636,Q6581097,male
+http://www.wikidata.org/entity/Q6581072,177956,Q6581072,female
+http://www.wikidata.org/entity/Q1052281,1165,Q1052281,trans woman
+http://www.wikidata.org/entity/Q48270,859,Q48270,non-binary
+http://www.wikidata.org/entity/Q2449503,310,Q2449503,trans man
+http://www.wikidata.org/entity/Q18116794,124,Q18116794,genderfluid
+http://www.wikidata.org/entity/Q12964198,70,Q12964198,genderqueer
+http://www.wikidata.org/entity/Q15145779,32,Q15145779,cisgender woman
+http://www.wikidata.org/entity/Q1097630,27,Q1097630,intersex
+http://www.wikidata.org/entity/Q15145778,26,Q15145778,cisgender man
+http://www.wikidata.org/entity/Q189125,24,Q189125,transgender
+http://www.wikidata.org/entity/Q301702,24,Q301702,two-spirit
+http://www.wikidata.org/entity/Q505371,22,Q505371,agender
+http://www.wikidata.org/entity/Q27679766,19,Q27679766,transmasculine
+http://www.wikidata.org/entity/Q27679684,17,Q27679684,transfeminine
+http://www.wikidata.org/entity/Q121307100,15,Q121307100,intersex woman
+http://www.wikidata.org/entity/Q121307094,13,Q121307094,intersex man
+http://www.wikidata.org/entity/Q859614,7,Q859614,bigender
+http://www.wikidata.org/.well-known/genid/b2edcea9638674569907739e5bab5e76,5,,http://www.wikidata.org/.well-known/genid/b2edcea9638674569907739e5bab5e76
+http://www.wikidata.org/entity/Q113124952,5,Q113124952,undisclosed gender
+http://www.wikidata.org/entity/Q3277905,4,Q3277905,māhū
+http://www.wikidata.org/entity/Q124637723,4,Q124637723,gender agnostic
+http://www.wikidata.org/entity/Q9151342,4,Q9151342,androgyne
+http://www.wikidata.org/entity/Q93955709,3,Q93955709,demigirl
+http://www.wikidata.org/entity/Q48279,3,Q48279,third gender
+http://www.wikidata.org/.well-known/genid/e88725609014e55e04f20fa0aeab2a74,3,,http://www.wikidata.org/.well-known/genid/e88725609014e55e04f20fa0aeab2a74
+http://www.wikidata.org/entity/Q48796147,2,Q48796147,nádleehi
+http://www.wikidata.org/entity/Q93954933,2,Q93954933,demiboy
+http://www.wikidata.org/entity/Q44148,1,Q44148,male organism
+http://www.wikidata.org/entity/Q16674976,1,Q16674976,hermaphroditism
+http://www.wikidata.org/entity/Q124850662,1,Q124850662,apagender
+http://www.wikidata.org/entity/Q1289754,1,Q1289754,neutrois
+http://www.wikidata.org/entity/Q52261234,1,Q52261234,neutral sex
+http://www.wikidata.org/entity/Q11287467,1,Q11287467,intersex person
+http://www.wikidata.org/entity/Q130477279,1,Q130477279,non-binary man
