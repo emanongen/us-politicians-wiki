@@ -1,0 +1,6 @@
+artifact,path,rows,columns
+key_uniqueness_audit,visual\analysisreport\final_integrated_analysis\tables\key_uniqueness_audit.csv,2,4
+integrated_master_person_level,visual\analysisreport\final_integrated_analysis\tables\integrated_master_person_level.csv,58438,61
+coverage_summary,visual\analysisreport\final_integrated_analysis\tables\coverage_summary.csv,2,5
+temporal_attention_lag_by_institution,visual\analysisreport\final_integrated_analysis\tables\temporal_attention_lag_by_institution.csv,214,6
+network_attention_coupling_base,visual\analysisreport\final_integrated_analysis\tables\network_attention_coupling_base.csv,58438,13

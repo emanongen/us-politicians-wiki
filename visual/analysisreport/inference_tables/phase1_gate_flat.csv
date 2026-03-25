@@ -1,0 +1,2 @@
+n_total,n_de,n_en_only,chi2_p,cramers_v,de_federal_share,en_federal_share,federal_delta_pp,gate_pass,mandatory_controls
+58438,19146,39292,0.0,0.5857209435385023,0.5460149538657334,0.03679543369687086,50.92195201688625,False,"['gov_level', 'branch']"

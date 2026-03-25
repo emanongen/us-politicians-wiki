@@ -1,0 +1,39 @@
+{
+  "phase1_gate": {
+    "n_total": 58438,
+    "n_de": 19146,
+    "n_en_only": 39292,
+    "chi2_p": 0.0,
+    "cramers_v": 0.5857209435385023,
+    "de_federal_share": 0.5460149538657334,
+    "en_federal_share": 0.03679543369687086,
+    "federal_delta_pp": 50.92195201688625,
+    "gate_pass": false,
+    "mandatory_controls": [
+      "gov_level",
+      "branch"
+    ]
+  },
+  "high_risk_missingness": [
+    {
+      "variable": "ethnicGroup",
+      "missing_n": 57923,
+      "coverage_pct": 0.88
+    },
+    {
+      "variable": "foreign_country",
+      "missing_n": 56637,
+      "coverage_pct": 3.08
+    },
+    {
+      "variable": "city_name",
+      "missing_n": 55664,
+      "coverage_pct": 4.75
+    },
+    {
+      "variable": "years_in_politics",
+      "missing_n": 41218,
+      "coverage_pct": 29.47
+    }
+  ]
+}

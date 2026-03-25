@@ -1,0 +1,95 @@
+{
+  "name": "zohran_mamdani_viz_style",
+  "version": "1.0.0",
+  "description": "Reusable visualization style profile for Zohran Mamdani analysis charts.",
+  "theme": {
+    "background": "#ffffff",
+    "grid": "#d9dee5",
+    "text": "#0f172a",
+    "table_header": "#23374d",
+    "table_metric_col": "#eef2f6",
+    "table_alt_row": "#f8fafc"
+  },
+  "palette": {
+    "us_trend": "#1f4e79",
+    "germany_trend": "#d1495b",
+    "en_pageviews": "#2a9d8f",
+    "de_pageviews": "#6c63a8"
+  },
+  "figure_layout": {
+    "main_dashboard": {
+      "figsize": [15, 10],
+      "height_ratios": [2.2, 1.9, 1.5],
+      "suptitle": "Visualization"
+    },
+    "lead_lag": {
+      "figsize": [16, 5],
+      "subplots": [1, 2]
+    },
+    "event_window_lag": {
+      "figsize": [14, 4],
+      "subplots": [1, 2]
+    }
+  },
+  "series_styles": {
+    "trend_us": {
+      "linewidth": 2.2,
+      "linestyle": "-",
+      "marker": "o",
+      "markersize": 3.2,
+      "markevery": 6
+    },
+    "trend_germany": {
+      "linewidth": 2.0,
+      "linestyle": "--",
+      "marker": "s",
+      "markersize": 3.0,
+      "markevery": 6
+    },
+    "pageviews_en_normalized": {
+      "linewidth": 1.9,
+      "linestyle": "-"
+    },
+    "pageviews_de_normalized": {
+      "linewidth": 1.9,
+      "linestyle": "--"
+    }
+  },
+  "axes": {
+    "hide_top_spine": true,
+    "hide_right_spine": true,
+    "grid_alpha": 0.5,
+    "grid_linewidth": 0.8,
+    "legend": {
+      "loc": "upper left",
+      "frameon": true,
+      "facecolor": "white",
+      "edgecolor": "#d9dee5"
+    }
+  },
+  "labels": {
+    "trends_title": "Google Trends Over Time",
+    "trends_y": "Google Trends index",
+    "normalized_pageviews_title": "Wikipedia Raw Pageviews Comparison (Normalized 0-100)",
+    "normalized_pageviews_y": "Normalized index (max daily value = 100)",
+    "normalized_pageviews_ylim": [0, 105],
+    "lead_lag_weekly_title": "Lead-Lag (Weekly)",
+    "lead_lag_weekly_x": "Lag (weeks, + means Germany/DE follows)",
+    "lead_lag_daily_title": "Lead-Lag (Daily Pageviews)",
+    "lead_lag_daily_x": "Lag (days, + means DE follows)",
+    "lead_lag_y": "Correlation"
+  },
+  "table": {
+    "fontsize": 9.5,
+    "scale": [1, 1.3],
+    "edgecolor": "#d9dee5",
+    "linewidth": 0.7,
+    "header_text_color": "white",
+    "body_text_color": "#0f172a"
+  },
+  "notes": [
+    "Use normalized EN/DE daily pageviews for shape comparability.",
+    "Interpret lag signs consistently: positive means Germany/DE follows.",
+    "Use event-window lag analysis (±7, ±14 days) for local timing robustness."
+  ]
+}

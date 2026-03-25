@@ -1,10 +1,17 @@
+"""Fetching people with position statements and exporting position-focused rows.
+
+Keeping this script focused is helping with downstream filtering. The logic is
+querying people, grouping statements per person, resolving labels, and then
+exploding position data so each row is easier to inspect.
+"""
+
 import os
 import time
 import pandas as pd
 from collections import defaultdict
 import json
 
-# From the initial python, retrieving functions and constants
+# Reusing shared query and utility helpers
 from wiki_us import (
     query_wikidata,
     process_results,
@@ -21,10 +28,8 @@ from wiki_us import (
 
 
 def explode_positions(df: pd.DataFrame) -> pd.DataFrame:
-    """Expand 'positions' JSON column into multiple rows."""
-    import json
-
-    def _parse_positions(val):
+    """Expanding the positions JSON column into multiple rows."""
+    def parse_pos(val):
         if not val:
             return []
         if isinstance(val, str):
@@ -39,7 +44,7 @@ def explode_positions(df: pd.DataFrame) -> pd.DataFrame:
 
     rows = []
     for _, row in df.iterrows():
-        pos_list = _parse_positions(row.get("positions"))
+        pos_list = parse_pos(row.get("positions"))
         if not pos_list:
             new = row.to_dict()
             new["position_label"] = None
@@ -77,28 +82,28 @@ def fetch(
     batch_size: int = BATCH_SIZE,
     year_bucket: int = YEAR_BUCKET,
     pointer_file: str = "pointer_politicians.txt",
-    out_csv: str = "politicians_positions.csv",
+    out_csv: str = "politicians_data.csv",
     start_year_forced: int | None = None,
     end_year_limit: int = 2025,
 ):
-    """Fetch Wikidata for U.S. nationals and process only positions."""
-    last_birthdate, last_person = load_pointer(pointer_file)
+    """Fetching Wikidata data for U.S. nationals and processing positions."""
+    last_date, last_id = load_pointer(pointer_file)
 
-    start_year0 = start_year_forced or (
-        (pd.to_datetime(last_birthdate, utc=True, errors="coerce").year // year_bucket) * year_bucket
-        if last_birthdate else 1701
+    year0 = start_year_forced or (
+        (pd.to_datetime(last_date, utc=True, errors="coerce").year // year_bucket) * year_bucket
+        if last_date else 1701
     )
 
-    for start_year in range(start_year0, end_year_limit + 1, year_bucket):
+    for start_year in range(year0, end_year_limit + 1, year_bucket):
         end = start_year + year_bucket - 1
         logger.info(f"Fetching {start_year}-{end}")
 
         while True:
             pointer_filter = ""
-            if last_birthdate and last_person:
+            if last_date and last_id:
                 pointer_filter = (
-                    f'FILTER((?birthdate > "{last_birthdate}"^^xsd:dateTime) || '
-                    f'(?birthdate = "{last_birthdate}"^^xsd:dateTime && STR(?person) > "{last_person}"))'
+                    f'FILTER((?birthdate > "{last_date}"^^xsd:dateTime) || '
+                    f'(?birthdate = "{last_date}"^^xsd:dateTime && STR(?person) > "{last_id}"))'
                 )
 
             query = f"""
@@ -172,26 +177,26 @@ def fetch(
                 time.sleep(RETRY_DELAY * (2 ** attempt))
 
             if df is None or df.empty:
-                save_pointer(last_birthdate, last_person, pointer_file)
+                save_pointer(last_date, last_id, pointer_file)
                 break
 
             df = process_results(df)
 
-            last_birthdate = df["birthdate"].iloc[-1]
-            last_person = df["person"].iloc[-1]
+            last_date = df["birthdate"].iloc[-1]
+            last_id = df["person"].iloc[-1]
 
-            # Aggregate rows into one row per person (collect positions/parties/education)
+            # Grouping rows per person and collecting repeated statements
             grouped = defaultdict(lambda: defaultdict(list))
             for _, row in df.iterrows():
                 pid = row.get("person")
                 if not pid:
                     continue
                 g = grouped[pid]
-                # single-value
+                # Keeping first values for single-value fields
                 for col in ["birthdate", "gender", "englishPage", "germanPage", "birthplace", "birthplaceCoord", "deathplace", "deathplaceCoord"]:
                     if row.get(col) and not g.get(col):
                         g[col] = row.get(col)
-                # multi-valued
+                # Collecting multi-value statements
                 if row.get("position"):
                     entry = (row.get("position"), row.get("positionStart"), row.get("positionEnd"))
                     if entry not in g["positions"]:
@@ -230,12 +235,12 @@ def fetch(
 
             agg = pd.DataFrame(agg_rows)
             if agg.empty:
-                save_pointer(last_birthdate, last_person, pointer_file)
+                save_pointer(last_date, last_id, pointer_file)
                 if len(df) < batch_size:
                     break
                 continue
 
-            # Resolve labels for all QIDs present
+            # Resolving labels for all QIDs seen in this batch
             all_qids = []
             for col in ["person", "birthplace", "deathplace", "gender"]:
                 if col in agg.columns:
@@ -268,7 +273,7 @@ def fetch(
                 q = qid_from_uri(x)
                 return labels.get(q) if q else None
 
-            # Build label JSONs and keep original QID lists
+            # Building label JSON payloads and keeping original QIDs
             rows_out = []
             for _, row in agg.iterrows():
                 out = row.to_dict()
@@ -313,17 +318,18 @@ def fetch(
 
             final = pd.DataFrame(rows_out)
 
-            # Prepare positions labels for explosion
+            # Preparing positions labels before exploding rows
             final["positions"] = final["positionsLabelsJSON"].fillna("[]").astype(str)
 
-            # Explode positions into separate rows
+            # Exploding positions into separate rows
             final = explode_positions(final)
 
             write_header = not os.path.exists(out_csv)
             with open(out_csv, "a", encoding="utf-8", newline="") as f:
                 final.to_csv(f, index=False, header=write_header)
 
-            save_pointer(last_birthdate, last_person, pointer_file)
+            # Saving pointer after each write for safer restarts.
+            save_pointer(last_date, last_id, pointer_file)
             if len(df) < batch_size:
                 break
 

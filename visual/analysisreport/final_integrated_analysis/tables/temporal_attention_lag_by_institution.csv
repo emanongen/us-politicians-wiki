@@ -1,0 +1,215 @@
+gov_level,branch,n,lag_days_median,lag_days_mean,en_over_de_pageviews_median
+"['federal', 'international', 'local']","['executive', 'legislative', 'judicial']",1,976.1681365740741,976.1681365740741,61.14323999480249
+"['federal', 'international', 'local']","['executive', 'legislative']",1,,,1.0
+"['federal', 'international', 'state', 'local']","['judicial', 'legislative', 'executive']",1,980.8165046296297,980.8165046296297,5.303317535545023
+"['federal', 'international', 'state']","['executive', 'legislative']",2,1026.089357638889,1026.089357638889,17.727194942504365
+"['federal', 'international', 'state']","['legislative', 'executive', 'judicial']",1,845.3988773148149,845.3988773148149,33.35169586986607
+"['federal', 'international', 'state']","['legislative', 'executive']",10,791.7853993055555,730.7286863425927,27.66466878633053
+"['federal', 'international', 'state']",['legislative'],13,2294.255445601852,2026.6416724537037,6.749284391311669
+"['federal', 'international']","['executive', 'judicial', 'legislative']",1,2084.949097222222,2084.949097222222,44.82048872180451
+"['federal', 'international']","['executive', 'judicial']",1,578.3892361111111,578.3892361111111,20.42397238278741
+"['federal', 'international']","['executive', 'legislative']",14,845.9360763888889,1102.108355591168,17.206167991520935
+"['federal', 'international']",['executive'],29,1230.9718171296297,1717.6005834929756,13.739174628989632
+"['federal', 'international']","['judicial', 'executive', 'legislative']",1,915.5156828703704,915.5156828703704,33.25646780961315
+"['federal', 'international']",['judicial'],1,700.6241666666666,700.6241666666666,6.791457972862217
+"['federal', 'international']","['legislative', 'executive']",20,1556.966753472222,1487.942322337963,9.978198291378945
+"['federal', 'international']","['legislative', 'judicial', 'executive']",2,605.1787962962962,605.1787962962962,60.93124026349938
+"['federal', 'international']",['legislative'],39,1633.1080787037038,1461.3396464646466,15.37893846479171
+"['federal', 'local', 'international', 'state']","['judicial', 'executive']",1,1010.4940277777778,1010.4940277777778,70.23983611723921
+"['federal', 'local', 'international']","['legislative', 'executive']",1,2300.4105324074076,2300.4105324074076,4.906385824139084
+"['federal', 'local', 'international']",['legislative'],1,975.5378703703703,975.5378703703703,44.4214403700033
+"['federal', 'local', 'state', 'international']","['legislative', 'executive']",2,1101.512638888889,1101.512638888889,1.0
+"['federal', 'local', 'state']","['executive', 'judicial']",1,,,1.0
+"['federal', 'local', 'state']",['executive'],1,899.7669444444444,899.7669444444444,36.21509648572325
+"['federal', 'local', 'state']","['legislative', 'executive', 'judicial']",4,2419.665011574074,2338.270026041667,5.992274819426783
+"['federal', 'local', 'state']","['legislative', 'executive']",33,1582.5438252314816,1362.307150607639,9.411764705882353
+"['federal', 'local', 'state']","['legislative', 'judicial']",2,2865.8833449074073,2865.8833449074073,8.346916896357472
+"['federal', 'local', 'state']",['legislative'],10,1502.9836284722223,1576.8684375,36.97227879362394
+"['federal', 'local']",['executive'],6,1217.3519560185184,1877.8655648148147,19.36111195998737
+"['federal', 'local']","['legislative', 'executive', 'judicial']",1,766.8613194444445,766.8613194444445,13.459926769731489
+"['federal', 'local']","['legislative', 'executive']",109,1855.6539351851852,1785.450801475981,8.354558038362665
+"['federal', 'local']","['legislative', 'judicial', 'executive']",1,0.0,0.0,4.987259490379615
+"['federal', 'local']","['legislative', 'judicial']",4,1602.8124652777778,1328.6693981481483,3.7790508694945557
+"['federal', 'local']",['legislative'],20,2059.513148148148,2031.1321518874645,4.435433271317949
+"['federal', 'state', 'international']","['executive', 'legislative']",1,699.5493171296297,699.5493171296297,33.96394138965746
+"['federal', 'state', 'international']",['executive'],1,1636.787627314815,1636.787627314815,63.076556651922424
+"['federal', 'state', 'international']","['judicial', 'executive']",1,1409.161122685185,1409.161122685185,39.35128133593719
+"['federal', 'state', 'international']","['legislative', 'executive']",21,1241.30125,1236.832080439815,13.229701353243117
+"['federal', 'state', 'international']","['legislative', 'judicial']",1,2674.129861111111,2674.129861111111,16.574110536196713
+"['federal', 'state', 'international']",['legislative'],8,1879.9183449074073,1915.6986507936508,10.79563444948889
+"['federal', 'state', 'local', 'international']","['legislative', 'executive']",2,4499.616359953703,4499.616359953703,40.65995281665904
+"['federal', 'state', 'local']","['executive', 'legislative']",1,292.92596064814813,292.92596064814813,25.21851798972016
+"['federal', 'state', 'local']",['executive'],1,699.2292939814815,699.2292939814815,37.783131234109135
+"['federal', 'state', 'local']","['judicial', 'legislative', 'executive']",1,1177.5231018518518,1177.5231018518518,21.271030494216614
+"['federal', 'state', 'local']","['legislative', 'executive']",34,1465.4203530092593,1519.5597263071895,10.114007584236763
+"['federal', 'state', 'local']","['legislative', 'judicial', 'executive']",4,1714.3224074074074,1419.886935763889,8.81727632322734
+"['federal', 'state', 'local']",['legislative'],5,1128.9108854166666,1276.0330931712963,19.723583833793214
+"['federal', 'state']","['executive', 'judicial', 'legislative']",4,1055.6600462962963,1052.4519849537037,17.827358447599874
+"['federal', 'state']","['executive', 'judicial']",3,179.9051851851852,610.9611188271605,18.5584343378183
+"['federal', 'state']","['executive', 'legislative', 'judicial']",2,1836.7268344907407,1836.7268344907407,14.4727402713266
+"['federal', 'state']","['executive', 'legislative']",36,1118.864976851852,1337.1404336873638,13.202369076479059
+"['federal', 'state']",['executive'],22,1144.463130787037,1161.3915908564816,15.650705234684736
+"['federal', 'state']","['judicial', 'executive', 'legislative']",1,1861.9521180555555,1861.9521180555555,63.37449309230875
+"['federal', 'state']","['judicial', 'executive']",7,1147.549837962963,1562.311078317901,9.914005839691061
+"['federal', 'state']","['judicial', 'legislative', 'executive']",7,1165.5904513888888,1288.8526322751325,10.775449101796408
+"['federal', 'state']","['judicial', 'legislative']",18,1748.317962962963,1880.4129230967078,24.198158760075486
+"['federal', 'state']",['judicial'],5,968.6778125,1750.9530347222221,35.049169435215944
+"['federal', 'state']","['legislative', 'executive', 'judicial']",12,1171.3757291666666,1205.4518875385802,16.541771423820904
+"['federal', 'state']","['legislative', 'executive']",450,1227.8176157407406,1215.3183741092764,9.845215381502692
+"['federal', 'state']","['legislative', 'judicial', 'executive']",9,1370.251886574074,1293.236356738683,6.180350098619329
+"['federal', 'state']","['legislative', 'judicial']",146,1910.4708796296295,1687.7070133339676,5.574781008612984
+"['federal', 'state']",['legislative'],2430,1766.315810185185,1631.1814939253409,4.373492898464653
+['federal'],"['executive', 'judicial']",27,1059.726076388889,1341.291537962963,18.594620689655173
+['federal'],"['executive', 'legislative']",30,1222.5220833333333,1350.909850734355,14.981626341245898
+['federal'],['executive'],756,1327.9197858796297,1738.5348721621585,13.164638231441543
+['federal'],"['judicial', 'executive', 'legislative']",1,1146.3806597222222,1146.3806597222222,7.3180024660912455
+['federal'],"['judicial', 'executive']",16,1143.965636574074,1145.0987453703704,26.372997940360328
+['federal'],"['judicial', 'legislative', 'executive']",2,991.0512847222221,991.0512847222221,28.882476071965293
+['federal'],"['judicial', 'legislative']",12,1153.187986111111,1278.9267717978394,6.512346323062667
+['federal'],['judicial'],155,1811.315341435185,2370.256786662582,20.258027073298894
+['federal'],"['legislative', 'executive', 'judicial']",2,247.32199652777777,247.32199652777777,8.277156943005556
+['federal'],"['legislative', 'executive']",73,897.7969444444444,1099.9451787749288,16.50833738060547
+['federal'],"['legislative', 'judicial']",29,1152.455150462963,1216.8544955300126,8.784441398217957
+['federal'],['legislative'],6039,1835.5247164351854,1699.9633256119441,4.286807859147742
+"['international', 'federal', 'local']","['executive', 'judicial']",1,972.4920023148148,972.4920023148148,11.104676142550248
+"['international', 'federal', 'local']",['executive'],1,677.6745717592593,677.6745717592593,14.022531435501373
+"['international', 'federal', 'local']","['legislative', 'executive']",1,1267.8680439814814,1267.8680439814814,12.496431120628122
+"['international', 'federal', 'state', 'local']","['executive', 'legislative']",1,1549.4732523148148,1549.4732523148148,36.34185054826046
+"['international', 'federal', 'state']","['executive', 'judicial', 'legislative']",1,430.14612268518516,430.14612268518516,16.522501355503344
+"['international', 'federal', 'state']","['executive', 'legislative', 'judicial']",2,928.3068460648149,928.3068460648149,28.709550853353768
+"['international', 'federal', 'state']","['executive', 'legislative']",7,1686.4562847222223,1457.1795171957672,9.504927975739196
+"['international', 'federal', 'state']","['legislative', 'judicial', 'executive']",1,47.33461805555555,47.33461805555555,1.0
+"['international', 'federal', 'state']",['legislative'],2,1533.2017476851852,1533.2017476851852,38.3632963631674
+"['international', 'federal']","['executive', 'judicial']",2,1153.6082754629629,1153.6082754629629,23.964414862799725
+"['international', 'federal']","['executive', 'legislative']",16,1229.0339641203705,1429.957087673611,21.446747312457987
+"['international', 'federal']",['executive'],25,1545.050306712963,1930.0550694444446,8.481398553220806
+"['international', 'federal']",['judicial'],2,351.28231481481487,351.28231481481487,7.341379724788309
+"['international', 'federal']","['legislative', 'executive', 'judicial']",1,485.7829398148148,485.7829398148148,11.291537978374452
+"['international', 'federal']","['legislative', 'executive']",10,1448.7927488425926,1278.5374030671296,10.914962006584723
+"['international', 'federal']","['legislative', 'judicial', 'executive']",1,109.96140046296296,109.96140046296296,1.0
+"['international', 'federal']","['legislative', 'judicial']",1,0.0,0.0,13.857489485603365
+"['international', 'federal']",['legislative'],18,2356.083611111111,2199.178302951389,3.31351806777757
+"['international', 'local', 'federal']","['executive', 'legislative']",1,1096.6056944444445,1096.6056944444445,13.176853055916775
+"['international', 'local', 'federal']",['legislative'],1,2566.2869560185186,2566.2869560185186,11.182640144665461
+"['international', 'local']",['executive'],3,282.13888310185166,282.13888310185166,1.225644386194845
+"['international', 'local']","['legislative', 'executive']",1,0.6043981481481482,0.6043981481481482,8.13822739480752
+"['international', 'local']",['legislative'],3,-1562.1616087962964,-2348.453348765432,1.5461903432877477
+"['international', 'state', 'federal']","['executive', 'judicial', 'legislative']",1,1427.5144675925926,1427.5144675925926,63.965913324226996
+"['international', 'state', 'federal']","['executive', 'legislative', 'judicial']",2,1148.4399131944444,1148.4399131944444,12.27799940789602
+"['international', 'state', 'federal']","['executive', 'legislative']",4,1966.7779976851853,2038.0344328703704,24.110311697600963
+"['international', 'state', 'federal']",['executive'],1,1865.0409837962964,1865.0409837962964,20.830169718624386
+"['international', 'state', 'federal']","['legislative', 'executive']",2,680.3301215277778,680.3301215277778,6.734754402224282
+"['international', 'state', 'federal']","['legislative', 'judicial']",1,2420.1280324074073,2420.1280324074073,6.431562252180809
+"['international', 'state', 'federal']",['legislative'],4,1307.9935127314816,1264.2313107638888,7.0726951088589205
+"['international', 'state']","['executive', 'legislative']",11,1138.2362731481483,1605.533096590909,11.155360688285903
+"['international', 'state']",['executive'],13,1287.264872685185,1377.2696358618234,15.353009708737863
+"['international', 'state']","['legislative', 'executive']",11,337.6770138888889,944.5763236531985,35.72245329411494
+"['international', 'state']",['legislative'],1,0.0,0.0,13.707317073170731
+['international'],"['executive', 'legislative']",8,1430.7806134259258,1927.0462781084657,12.834691933548074
+['international'],['executive'],323,1571.9792708333334,2170.3126365341636,10.849320655124789
+['international'],['judicial'],10,18.993252314814814,1046.4192322530862,3.0723575352483152
+['international'],"['legislative', 'executive']",12,2084.3627314814817,2708.0585358796297,12.360697270475843
+['international'],['legislative'],412,964.2997916666667,1373.8158182778755,9.354174951094077
+"['local', 'federal', 'international', 'state']","['executive', 'legislative']",1,0.0,0.0,83.26136267456623
+"['local', 'federal', 'international']",['legislative'],1,-582.313587962963,-582.313587962963,2.5078822621541175
+"['local', 'federal', 'state']","['executive', 'legislative']",17,1628.714861111111,1592.8875532407408,3.3976502485314053
+"['local', 'federal', 'state']",['legislative'],4,1726.339380787037,1494.4370804398147,32.52876454525327
+"['local', 'federal']","['executive', 'judicial']",1,1139.1564930555555,1139.1564930555555,14.566212871287128
+"['local', 'federal']","['executive', 'legislative']",73,1840.5708796296296,1866.3647160276473,4.72365165759525
+"['local', 'federal']",['executive'],4,1144.9735243055557,1144.9735243055557,3.934749100873437
+"['local', 'federal']","['legislative', 'executive']",6,1631.769033564815,1554.7980381944444,7.633313970374673
+"['local', 'federal']",['legislative'],9,1565.6396875,1643.8487996031747,4.092918192918193
+"['local', 'international', 'federal', 'state']","['executive', 'legislative']",1,837.884849537037,837.884849537037,14.77316100978379
+"['local', 'international', 'federal']",['executive'],1,1556.3573148148148,1556.3573148148148,14.127930341594105
+"['local', 'international']","['legislative', 'executive']",1,,,1.0
+"['local', 'international']",['legislative'],2,1829.3066087962964,1829.3066087962964,16.175526537489468
+"['local', 'state', 'federal']","['executive', 'judicial', 'legislative']",1,1908.3882291666666,1908.3882291666666,6.915452361889511
+"['local', 'state', 'federal']","['executive', 'judicial']",1,1259.3148611111112,1259.3148611111112,53.54451395572666
+"['local', 'state', 'federal']","['executive', 'legislative']",15,1799.2784837962963,1934.7759686609688,3.5920120249087395
+"['local', 'state', 'federal']",['executive'],1,1740.2808564814816,1740.2808564814816,37.87997837448189
+"['local', 'state', 'federal']","['judicial', 'legislative']",1,0.0,0.0,13.190171258376768
+"['local', 'state', 'federal']","['legislative', 'executive']",1,1463.5003472222222,1463.5003472222222,11.491723202170963
+"['local', 'state', 'federal']",['legislative'],1,1559.7471759259258,1559.7471759259258,1.0
+"['local', 'state']","['executive', 'judicial']",3,2747.6050694444443,3092.1731558641973,5.918899171943497
+"['local', 'state']","['executive', 'legislative']",38,1868.2303703703703,2092.3327764550268,8.562251602156074
+"['local', 'state']",['executive'],36,1267.218252314815,1550.236835978836,11.513354799851742
+"['local', 'state']","['legislative', 'executive']",6,1280.7996701388888,1016.9589670138889,9.679683678460785
+"['local', 'state']",['legislative'],2,4062.6487847222224,4062.6487847222224,27.240816525382442
+['local'],"['executive', 'judicial']",1,2624.5221064814814,2624.5221064814814,15.594377510040161
+['local'],"['executive', 'legislative']",5,491.32611689814814,491.32611689814814,1.0
+['local'],['executive'],266,2749.926545138889,2506.852255535427,10.925810658994937
+['local'],['judicial'],2,3543.6389988425926,3543.6389988425926,14.268411712599473
+['local'],"['legislative', 'executive']",4,1925.4607696759258,1925.4607696759258,15.6582487284724
+['local'],['legislative'],10,2246.0353935185185,2885.3458854166665,14.609933533642902
+"['state', 'federal', 'international']","['executive', 'legislative']",3,1426.6990740740741,1680.3944444444442,31.405687524685437
+"['state', 'federal', 'international']",['executive'],2,1666.9977256944444,1666.9977256944444,11.510866298729468
+"['state', 'federal', 'international']","['judicial', 'legislative', 'executive']",1,861.7470717592593,861.7470717592593,41.35532873806999
+"['state', 'federal', 'international']","['legislative', 'executive']",5,724.7558217592592,1131.2640625,23.71465082881877
+"['state', 'federal', 'international']",['legislative'],6,1985.9997453703704,1516.0933842592592,13.248951508940127
+"['state', 'federal', 'local', 'international']",['legislative'],1,,,1.0
+"['state', 'federal', 'local']","['executive', 'legislative']",5,1175.6021064814815,1006.0393055555556,20.64835920613087
+"['state', 'federal', 'local']","['judicial', 'legislative']",1,2476.9588078703705,2476.9588078703705,1.0
+"['state', 'federal', 'local']","['legislative', 'executive', 'judicial']",1,1310.2432638888888,1310.2432638888888,13.881061598951508
+"['state', 'federal', 'local']","['legislative', 'executive']",21,1646.8218287037037,1860.8497984749456,2.699935746412508
+"['state', 'federal', 'local']","['legislative', 'judicial']",1,2214.880405092593,2214.880405092593,13.527889864704486
+"['state', 'federal']","['executive', 'judicial', 'legislative']",5,1414.6069097222223,1409.5742037037037,9.157295619179028
+"['state', 'federal']","['executive', 'judicial']",14,915.3489409722222,818.5786292989418,16.511878353591868
+"['state', 'federal']","['executive', 'legislative', 'judicial']",7,1183.9485185185185,1238.768503637566,17.433867141162516
+"['state', 'federal']","['executive', 'legislative']",259,1260.0480208333333,1308.1795655306412,7.967192923524801
+"['state', 'federal']",['executive'],34,1027.8135706018518,1307.0950538917823,19.720076178970466
+"['state', 'federal']","['judicial', 'executive', 'legislative']",14,1673.7913252314816,1747.9529753637567,7.8356369965300425
+"['state', 'federal']","['judicial', 'executive']",2,1260.7733680555555,1260.7733680555555,58.40100072862458
+"['state', 'federal']","['judicial', 'legislative', 'executive']",7,1183.515324074074,1228.3826636904762,9.106421872516293
+"['state', 'federal']","['judicial', 'legislative']",176,1923.3566203703704,1826.2183302910055,5.492216492296492
+"['state', 'federal']",['judicial'],7,2269.84181712963,3039.265899470899,55.53289223819138
+"['state', 'federal']","['legislative', 'executive', 'judicial']",2,1385.551701388889,1385.551701388889,28.75647443391355
+"['state', 'federal']","['legislative', 'executive']",156,1169.7334780092592,1140.7777130681818,8.391614522551432
+"['state', 'federal']","['legislative', 'judicial', 'executive']",8,1187.095306712963,1195.3414453125001,9.438355823965558
+"['state', 'federal']","['legislative', 'judicial']",40,1192.0957349537036,1479.2941924189813,6.762698126285279
+"['state', 'federal']",['legislative'],1958,1845.5695949074075,1727.5306651439846,3.5793307095309403
+"['state', 'international', 'federal']","['executive', 'legislative', 'judicial']",1,,,1.0
+"['state', 'international', 'federal']","['executive', 'legislative']",4,1266.3523668981481,1275.7564901620372,11.051953180672376
+"['state', 'international', 'federal']",['executive'],2,1393.961412037037,1393.961412037037,14.51519917277172
+"['state', 'international', 'federal']","['judicial', 'executive', 'legislative']",1,2350.5426851851853,2350.5426851851853,12.885521885521886
+"['state', 'international', 'federal']","['legislative', 'executive']",3,1437.8171412037036,1111.3843094135802,3.487970388648982
+"['state', 'international', 'federal']",['legislative'],1,557.655162037037,557.655162037037,29.86863465182101
+"['state', 'international']","['executive', 'judicial']",2,576.5940451388889,576.5940451388889,27.703791531753232
+"['state', 'international']","['executive', 'legislative', 'judicial']",1,730.5394907407407,730.5394907407407,2.5826373070108835
+"['state', 'international']","['executive', 'legislative']",7,1067.5097858796296,1105.3079494598767,7.195907413619591
+"['state', 'international']",['executive'],4,1724.0077662037038,2377.8335069444443,9.98575143914923
+"['state', 'international']","['judicial', 'legislative', 'executive']",1,1245.729224537037,1245.729224537037,26.057380373073805
+"['state', 'international']","['legislative', 'executive']",5,1544.3833333333334,2206.4987523148147,12.63202918606114
+"['state', 'international']",['legislative'],3,5996.724803240741,5996.724803240741,1.0
+"['state', 'local', 'federal', 'international']","['legislative', 'executive', 'judicial']",1,1199.6790393518518,1199.6790393518518,12.995747626582279
+"['state', 'local', 'federal']","['executive', 'judicial']",1,1584.7883449074075,1584.7883449074075,1.0
+"['state', 'local', 'federal']","['judicial', 'executive', 'legislative']",1,0.0,0.0,1.0
+"['state', 'local', 'federal']","['legislative', 'executive', 'judicial']",1,2654.8250694444446,2654.8250694444446,24.94844517184943
+"['state', 'local', 'federal']","['legislative', 'executive']",17,1781.3570717592593,1794.6893851273148,4.373721055465805
+"['state', 'local', 'federal']",['legislative'],1,1836.3701041666666,1836.3701041666666,5.221685082872928
+"['state', 'local', 'international', 'federal']","['legislative', 'executive']",1,1087.9093402777778,1087.9093402777778,1.0
+"['state', 'local']","['executive', 'judicial', 'legislative']",1,3710.1351157407407,3710.1351157407407,13.665524625267667
+"['state', 'local']","['executive', 'judicial']",1,1845.4750578703704,1845.4750578703704,9.332639391745111
+"['state', 'local']","['executive', 'legislative']",11,1485.9418287037038,1697.1644675925927,26.96110615113431
+"['state', 'local']",['executive'],21,1743.5857523148147,1934.860919834308,12.464631297964631
+"['state', 'local']","['judicial', 'executive']",1,1770.6478472222223,1770.6478472222223,6.505111080823225
+"['state', 'local']","['judicial', 'legislative', 'executive']",1,2745.621087962963,2745.621087962963,3.8195794309948754
+"['state', 'local']","['legislative', 'executive', 'judicial']",2,1360.3331597222223,1360.3331597222223,50.143986490123254
+"['state', 'local']","['legislative', 'executive']",33,1940.5395891203705,2735.745787808642,17.254687398218792
+"['state', 'local']","['legislative', 'judicial', 'executive']",1,5235.889594907408,5235.889594907408,55.34268833087149
+"['state', 'local']","['legislative', 'judicial']",1,1331.018101851852,1331.018101851852,5.99228337671997
+"['state', 'local']",['legislative'],1,1228.5625578703705,1228.5625578703705,5.687315634218289
+['state'],"['executive', 'judicial', 'legislative']",5,1188.9524074074075,-228.85811574074086,4.818029115341545
+['state'],"['executive', 'judicial']",22,1263.4943402777778,1620.7647277046783,4.952235484127015
+['state'],"['executive', 'legislative', 'judicial']",5,1378.0425694444443,1114.6861718750001,3.984593837535014
+['state'],"['executive', 'legislative']",512,1106.7349594907407,1120.6348597631265,6.572113448926299
+['state'],['executive'],1456,1133.166076388889,1096.8488163596699,5.877462939634929
+['state'],"['judicial', 'executive', 'legislative']",4,974.2543287037037,785.8017881944445,6.5929632388347175
+['state'],"['judicial', 'executive']",36,1373.6818113425925,1615.203939686214,5.926903844114993
+['state'],"['judicial', 'legislative', 'executive']",6,1343.6016261574073,1250.9310802469136,4.031318005804277
+['state'],"['judicial', 'legislative']",6,2213.624027777778,1894.3073900462962,6.3371494557919394
+['state'],['judicial'],71,1999.5902662037038,2059.0346144812092,8.085908319185059
+['state'],"['legislative', 'executive', 'judicial']",7,1190.844201388889,924.8934391534392,4.102231604342581
+['state'],"['legislative', 'executive']",592,1105.460185185185,1018.6910165928495,5.825033025192478
+['state'],"['legislative', 'judicial', 'executive']",5,1552.9525925925925,1488.1994930555556,4.562484441125218
+['state'],"['legislative', 'judicial']",8,1636.1780729166667,1979.5033289930554,9.520200536264023
+['state'],['legislative'],1401,1237.9319328703705,1252.750476478087,4.513767629281397

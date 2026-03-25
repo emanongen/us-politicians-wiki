@@ -1,0 +1,4 @@
+figure,path,note
+fig01_creation_lag_hist.png,visual\analysisreport\final_integrated_analysis\figures\fig01_creation_lag_hist.png,Distribution of page creation lag between DE and EN for persons with both pages.
+fig02_pageviews_ratio_box.png,visual\analysisreport\final_integrated_analysis\figures\fig02_pageviews_ratio_box.png,Attention asymmetry by coverage cohort.
+fig03_en_pagerank_vs_pageviews.png,visual\analysisreport\final_integrated_analysis\figures\fig03_en_pagerank_vs_pageviews.png,Network-attention coupling in EN.

@@ -1,0 +1,6 @@
+hypothesis,status,test,p_value,effect_size,simple_result
+H1 Durkheimian dominance,weak support,paired t-test (institutional vs structural R2),9.760832890014986e-43,-0.455497520822796,"institutional mean r2=0.120, structural mean r2=0.575, combined mean r2=0.592"
+H2 Tardean dominance,supported,paired t-test (structural vs institutional R2),9.760832890014986e-43,0.455497520822796,mean r2 delta (structural - institutional)=0.4555; combined uplift over best=0.0171
+H3 Imitation pipeline,pending,data availability check,,,missing meta_enriched file with EN/DE creation dates and article lengths
+H4 Partisan mediation,not supported,two-proportion z-test,,0.0,"party share DE=1.000 (95% CI 1.000-1.000), EN-only=1.000 (95% CI 1.000-1.000), z=nan"
+H5 Coverage asymmetry,partial,"chi-square (local/state, fed-exec/international)",0.0,0.00879842750675866,local/state EN-only=0.931 vs DE=0.314 (p=0); fed-exec/intl DE=0.100 vs EN-only=0.091 (p=1.006e-09)

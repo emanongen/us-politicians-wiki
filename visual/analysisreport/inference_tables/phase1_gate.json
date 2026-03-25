@@ -1,0 +1,15 @@
+{
+  "n_total": 58438,
+  "n_de": 19146,
+  "n_en_only": 39292,
+  "chi2_p": 0.0,
+  "cramers_v": 0.5857209435385023,
+  "de_federal_share": 0.5460149538657334,
+  "en_federal_share": 0.03679543369687086,
+  "federal_delta_pp": 50.92195201688625,
+  "gate_pass": false,
+  "mandatory_controls": [
+    "gov_level",
+    "branch"
+  ]
+}

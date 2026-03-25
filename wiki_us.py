@@ -1,5 +1,8 @@
-"""This script fetches notable US persons from Wikidata, processes the data,and saves it into a csv file
-The data inculdes birthdate. birthplace, gender, occupation, and Wikipedia page links.
+"""Fetching notable people linked to the United States from Wikidata.
+
+Keeping this script plain and repeatable is helping with long data runs. The
+flow is querying in batches, grouping rows per person, resolving labels, and
+appending clean records to a CSV output file.
 """
 
 import requests
@@ -10,8 +13,9 @@ import os
 import logging
 import argparse
 from collections import defaultdict
+from typing import Optional
 
-# Configuration
+# Setting runtime configuration
 BATCH_SIZE = 250
 MAX_RETRIES = 8
 RETRY_DELAY = 10
@@ -21,7 +25,7 @@ YEAR_BUCKET = 10
 WIKIDATA_URL = "https://query.wikidata.org/sparql"
 HEADERS = {
     "Accept": "application/sparql-results+json",
-    "User-Agent": "wiki_us/1.0 (contact: soc.evgeniiatcoi@gmail.com)",
+    "User-Agent": "wiki_us (contact: soc.evgeniiatcoi@gmail.com)",
 }
 
 SESSION = requests.Session()
@@ -31,18 +35,10 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 
-# Utilities
+# Running helper utilities
 
 def query_data(query: str):
-    """
-    Inputs:
-      - query: SPARQL query string
-    Output:
-      - pandas.DataFrame parsed from CSV / JSON response, or None on failure
-
-    How it works:
-      - Posts to Wikidata SPARQL endpoint with retries, attempts CSV parse then JSON fallback.
-    """
+    """Querying Wikidata and returning a DataFrame or None on failure."""
     for attempt in range(MAX_RETRIES):
         try:
             resp = SESSION.post(
@@ -56,22 +52,29 @@ def query_data(query: str):
             time.sleep(RETRY_DELAY * (2 ** attempt))
             continue
 
-        if resp.status_code in (429, 504):
-            wait = int(resp.headers.get("Retry-After", RETRY_DELAY * (2 ** attempt)))
+        if resp.status_code in (403, 429, 504):
+            # Applying exponential backoff and capping waits at 30s
+            backoff_wait = min(RETRY_DELAY * (2 ** attempt), 30)
+            # Reading retry-after when present and still capping at 30s
+            server_wait = int(resp.headers.get("Retry-After", backoff_wait))
+            wait = min(server_wait, 30)
             logger.warning(f"Rate limited ({resp.status_code}). Waiting {wait}s...")
             time.sleep(wait)
             continue
 
         if resp.status_code != 200:
-            logger.error(f"Unexpected status {resp.status_code}")
+            logger.error(f"Unexpected status {resp.status_code}: {resp.text[:200]}")
             return None
 
         try:
-            return pd.read_csv(io.StringIO(resp.text))
+            result = pd.read_csv(io.StringIO(resp.text))
+            time.sleep(0.1)  # Keeping small pauses to avoid hammering Wikidata
+            return result
         except Exception:
             try:
                 data = resp.json()
                 rows = data.get("results", {}).get("bindings", [])
+                time.sleep(0.1)  # Keeping small pauses to avoid hammering Wikidata
                 return pd.DataFrame(rows)
             except Exception:
                 logger.error("Failed to parse Wikidata response.")
@@ -82,20 +85,12 @@ def query_data(query: str):
 
 
 def parse_results(df: pd.DataFrame) -> pd.DataFrame:
-    """
-    Inputs:
-      - df: DataFrame from SPARQL bindings or CSV
-    Output:
-      - normalized DataFrame with plain values and parsed birthdate column
-
-    How it works:
-      - Converts dict bindings to their .value entries and adds birthdate_dt parsed column.
-    """
+    """Converting SPARQL-like bindings into plain values."""
     if df is None or df.empty:
         return pd.DataFrame()
 
     for col in df.columns:
-        # explicit loop for clarity (avoid compact comprehensions)
+        # Keeping the loop explicit for easier reading
         new_vals = []
         for x in df[col]:
             if isinstance(x, dict):
@@ -109,12 +104,12 @@ def parse_results(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def load_pointer(filename="pointer.txt"):
+def load_pointer(path="pointer.txt"):
     """Load the last processed birthdate and person URI from file."""
-    if not os.path.exists(filename):
+    if not os.path.exists(path):
         return None, None
     try:
-        with open(filename, "r") as f:
+        with open(path, "r") as f:
             content = f.read().strip()
         if not content:
             return None, None
@@ -124,12 +119,12 @@ def load_pointer(filename="pointer.txt"):
         return None, None
 
 
-def save_pointer(birthdate, person, filename="pointer.txt"):
+def save_pointer(birthdate, person, path="pointer.txt"):
     """Save progress pointer atomically."""
-    tmp = filename + ".tmp"
+    tmp = path + ".tmp"
     with open(tmp, "w") as f:
         f.write(f"{birthdate}|{person or ''}")
-    os.replace(tmp, filename)
+    os.replace(tmp, path)
 
 
 def get_qid(uri: str) -> Optional[str]:
@@ -142,16 +137,8 @@ def get_qid(uri: str) -> Optional[str]:
 
 
 def label_qid(qids: list, batch_size: int = 50, pause: float = 0.12) -> dict:
-    """
-    Inputs:
-      - qids: list of QIDs (may contain duplicates)
-    Output:
-      - dict mapping qid -> English label (or None)
-
-    How it works:
-      - Uses wbgetentities to fetch labels in batches with simple retry logic.
-    """
-    # make unique list explicitly
+    """Fetching English labels for QIDs in batches."""
+    # Building a unique list while keeping input order
     unique_qids = []
     seen = set()
     for q in qids:
@@ -207,7 +194,7 @@ def label_qid(qids: list, batch_size: int = 50, pause: float = 0.12) -> dict:
     return labels
 
 
-# Main fetch
+# Running main fetch flow
 
 def fetch_data(
     batch_size=BATCH_SIZE,
@@ -217,35 +204,35 @@ def fetch_data(
     start_year_forced=None,
     end_year_limit=2025,
 ):
-    """Fetch labeled person data from Wikidata (US citizens) and save to CSV."""
-    last_birthdate, last_person = load_pointer(pointer_file)
+    """Fetching labeled person data from Wikidata and saving to CSV."""
+    last_date, last_id = load_pointer(pointer_file)
 
-    # Determine starting year
+    # Determining the start year from pointer state
     if start_year_forced:
-        start_year0 = start_year_forced
-    elif last_birthdate:
-        dt = pd.to_datetime(last_birthdate, utc=True, errors="coerce")
-        start_year0 = (dt.year // year_bucket) * year_bucket if not pd.isna(dt) else 1701
+        year0 = start_year_forced
+    elif last_date:
+        dt = pd.to_datetime(last_date, utc=True, errors="coerce")
+        year0 = (dt.year // year_bucket) * year_bucket if not pd.isna(dt) else 1701
     else:
-        start_year0 = 1701
+        year0 = 1701
 
-    batch_number = 0
+    batch_no = 0
 
-    for start_year in range(start_year0, end_year_limit + 1, year_bucket):
+    for start_year in range(year0, end_year_limit + 1, year_bucket):
         end_year = start_year + year_bucket - 1
         logger.info(f"Year bucket: {start_year}-{end_year}")
 
         while True:
-            date_filter = (
+            date_sql = (
                 f'FILTER (?birthdate >= "{start_year}-01-01T00:00:00Z"^^xsd:dateTime && '
                 f'?birthdate <= "{end_year}-12-31T23:59:59Z"^^xsd:dateTime)'
             )
 
-            pointer_filter = ""
-            if last_birthdate and last_person:
-                pointer_filter = (
-                    f'FILTER((?birthdate > "{last_birthdate}"^^xsd:dateTime) || '
-                    f'(?birthdate = "{last_birthdate}"^^xsd:dateTime && STR(?person) > "{last_person}"))'
+            ptr_sql = ""
+            if last_date and last_id:
+                ptr_sql = (
+                    f'FILTER((?birthdate > "{last_date}"^^xsd:dateTime) || '
+                    f'(?birthdate = "{last_date}"^^xsd:dateTime && STR(?person) > "{last_id}"))'
                 )
 
             query = f"""
@@ -259,7 +246,7 @@ def fetch_data(
                     ?person wdt:P27 wd:Q30 .
                     ?person wdt:P21 ?gender .
                     ?person wdt:P569 ?birthdate .
-                    {date_filter}
+                    {date_sql}
                     OPTIONAL {{ ?person wdt:P19 ?birthplace. }}
                     OPTIONAL {{ ?person wdt:P106 ?occupation. }}
                     ?englishPage schema:about ?person ;
@@ -270,7 +257,7 @@ def fetch_data(
                                     schema:inLanguage "de" ;
                                     schema:isPartOf <https://de.wikipedia.org/> .
                     }}
-                    {pointer_filter}
+                    {ptr_sql}
                 }}
                 ORDER BY ?birthdate ?person
                 LIMIT {batch_size}
@@ -279,16 +266,16 @@ def fetch_data(
             df = query_data(query)
             if df is None:
                 logger.error("Query failed. Saving pointer and stopping.")
-                save_pointer(last_birthdate, last_person, pointer_file)
+                save_pointer(last_date, last_id, pointer_file)
                 return
             if df.empty:
                 break
 
             df = parse_results(df)
-            last_birthdate = df["birthdate"].iloc[-1]
-            last_person = df["person"].iloc[-1]
+            last_date = df["birthdate"].iloc[-1]
+            last_id = df["person"].iloc[-1]
 
-            # Aggregate rows by person and dedupe occupations into a set
+            # Grouping rows by person and deduping occupations
             from collections import defaultdict
 
             grouped = defaultdict(lambda: {"birthdate": None, "birthplace": None, "gender": None, "englishPage": None, "germanPage": None, "occupations": set()})
@@ -297,7 +284,7 @@ def fetch_data(
                 if not pid:
                     continue
                 g = grouped[pid]
-                # single value fields: keep first non-empty
+                # Keeping first non-empty values in single-value fields
                 if not g["birthdate"] and row.get("birthdate"):
                     g["birthdate"] = row.get("birthdate")
                 if not g["birthplace"] and row.get("birthplace"):
@@ -313,10 +300,10 @@ def fetch_data(
                 if occ:
                     g["occupations"].add(occ)
 
-            # Build aggregated dataframe (one row per person)
+            # Building one aggregated row per person
             agg_rows = []
             for pid, vals in grouped.items():
-                occ_list = sorted(list(vals["occupations"]))  # deterministic order
+                occ_list = sorted(list(vals["occupations"]))  # Keeping deterministic order
                 agg_rows.append({
                     "person": pid,
                     "birthdate": vals.get("birthdate"),
@@ -329,10 +316,10 @@ def fetch_data(
 
             out_df = pd.DataFrame(agg_rows)
             if out_df.empty:
-                save_pointer(last_birthdate, last_person, pointer_file)
+                save_pointer(last_date, last_id, pointer_file)
                 break
 
-            # Resolve labels for aggregated QIDs
+            # Resolving labels for collected QIDs
             all_qids = []
             all_qids += [get_qid(x) for x in out_df.get("person", []) if x]
             all_qids += [get_qid(x) for x in out_df.get("birthplace", []) if x]
@@ -349,7 +336,7 @@ def fetch_data(
             out_df["personLabel"] = [labels.get(get_qid(p)) for p in out_df.get("person", [])]
             out_df["birthplaceLabel"] = [labels.get(get_qid(p)) for p in out_df.get("birthplace", [])]
 
-            # Map occupation QIDs to labels (list per person)
+            # Mapping occupation QIDs to labels
             occ_labels = []
             for occs in out_df.get("occupation", []):
                 labels_list = []
@@ -360,7 +347,7 @@ def fetch_data(
             out_df["occupationLabel"] = occ_labels
             out_df["genderLabel"] = [labels.get(get_qid(p)) for p in out_df.get("gender", [])]
 
-            # Keep only labeled fields + Wikipedia pages
+            # Keeping only labeled fields and page links
             keep_cols = [
                 "person",
                 "personLabel",
@@ -373,13 +360,13 @@ def fetch_data(
             ]
             final = out_df[[c for c in keep_cols if c in out_df.columns]]
 
-            # Write results (one row per person, occupations deduped)
+            # Writing batch rows to CSV output
             write_header = not os.path.exists(out_csv)
             final.to_csv(out_csv, mode="a", index=False, header=write_header, encoding="utf-8")
 
-            save_pointer(last_birthdate, last_person, pointer_file)
-            batch_number += 1
-            logger.info(f"Saved batch {batch_number} ({len(df)} rows)")
+            save_pointer(last_date, last_id, pointer_file)
+            batch_no += 1
+            logger.info(f"Saved batch {batch_no} ({len(df)} rows)")
 
             if len(df) < batch_size:
                 break
@@ -403,3 +390,10 @@ if __name__ == "__main__":
         start_year_forced=args.start_year,
         end_year_limit=args.end_year,
     )
+
+
+# Keeping compatibility aliases used by other scripts.
+query_wikidata = query_data
+process_results = parse_results
+qid_from_uri = get_qid
+label_for_qid = label_qid

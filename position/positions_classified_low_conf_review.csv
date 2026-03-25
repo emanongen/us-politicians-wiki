@@ -1,0 +1,938 @@
+position_label,context_text,part_of_chain,subclass_chain,parent_org_chain,branch,gov_level,branch_score,level_score,branch_method,level_method,confidence_tier,profession_group,branch_evidence,level_evidence,review_context
+presiding bishop of the episcopal church,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+bishop,"clergy | pastor -> presbyter -> ordinary -> head of a diocese |  | eparchy, diocese, ordinariate",clergy,pastor -> presbyter -> ordinary -> head of a diocese,,,,0,0,no_signal,no_signal,unclassified,religious,,,"clergy | pastor -> presbyter -> ordinary -> head of a diocese | | eparchy, diocese, ordinariate clergy pastor -> presbyter -> ordinary -> head of a diocese nan"
+deacon,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+hollis chair of divinity,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president," | manager -> leader of organization -> person -> leader |  | organization, enterprise",,manager -> leader of organization -> person -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,"| manager -> leader of organization -> person -> leader | | organization, enterprise nan manager -> leader of organization -> person -> leader nan || | head of state -> politician -> ruler -> public office -> statesperson -> leader -> professional -> governing body | | state nan head of state -> politician -> ruler -> public office -> statesperson -> leader -> professional -> governing body nan"
+harvard university librarian, | librarian -> information professional -> library personnel |  | harvard library,,librarian -> information professional -> library personnel,,,,0,0,no_signal,no_signal,unclassified,education,,,| librarian -> information professional -> library personnel | | harvard library nan librarian -> information professional -> library personnel nan
+roman catholic archbishop of baltimore,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+apostolic administrator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of rutgers university,rutgers university |  |  | ,rutgers university,,,,,0,0,no_signal,no_signal,unclassified,education,,,rutgers university | | | rutgers university nan nan
+trustee,board of directors | director -> board member -> administrator -> chief manager -> leader of organization -> member |  | ,board of directors,director -> board member -> administrator -> chief manager -> leader of organization -> member,,,,0,0,no_signal,no_signal,unclassified,,,,board of directors | director -> board member -> administrator -> chief manager -> leader of organization -> member | | board of directors director -> board member -> administrator -> chief manager -> leader of organization -> member nan || trust -> trusteeship | | | trust -> trusteeship nan nan
+president of georgetown university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+pastor,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+provincial superior,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chancellor,higher education institution | university head |  | ,higher education institution,university head,,,,0,0,no_signal,no_signal,unclassified,education,,,higher education institution | university head | | higher education institution university head nan || | politician -> official -> executive -> professional -> public office -> manager -> leader of organization | | nan politician -> official -> executive -> professional -> public office -> manager -> leader of organization nan
+professor,university -> research institute | university teacher -> research fellow -> teacher -> academic -> researcher |  | ,university -> research institute,university teacher -> research fellow -> teacher -> academic -> researcher,,,,0,0,no_signal,no_signal,unclassified,education,,,university -> research institute | university teacher -> research fellow -> teacher -> academic -> researcher | | university -> research institute university teacher -> research fellow -> teacher -> academic -> researcher nan
+titular bishop,"catholic church hierarchy -> catholic clergy | catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric |  | titular see, diocese of the catholic church",catholic church hierarchy -> catholic clergy,catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> catholic clergy | catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric | | titular see, diocese of the catholic church catholic church hierarchy -> catholic clergy catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric nan"
+coadjutor bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+vicar general,"catholic church hierarchy -> catholic clergy -> government of the catholic church | vicar -> episcopal vicar -> catholic priest -> head of a diocese |  | general vicariate, vicariate (eastern orthodoxy), church congregation, evangelic-lutheran congregation, vicariate, vicariate (catholic), pastoral zone, episcopal vicariate, territorial episcopal vicariate",catholic church hierarchy -> catholic clergy -> government of the catholic church,vicar -> episcopal vicar -> catholic priest -> head of a diocese,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> catholic clergy -> government of the catholic church | vicar -> episcopal vicar -> catholic priest -> head of a diocese | | general vicariate, vicariate (eastern orthodoxy), church congregation, evangelic-lutheran congregation, vicariate, vicariate (catholic), pastoral zone, episcopal vicariate, territorial episcopal vicariate catholic church hierarchy -> catholic clergy -> government of the catholic church vicar -> episcopal vicar -> catholic priest -> head of a diocese nan"
+roman catholic bishop of philadelphia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+board member,board of directors -> membership organization | member -> administrator |  | ,board of directors -> membership organization,member -> administrator,,,,0,0,no_signal,no_signal,unclassified,,,,board of directors -> membership organization | member -> administrator | | board of directors -> membership organization member -> administrator nan || board of directors -> junta | board member | | board of directors -> junta board member nan
+evacuation day flag-raiser,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+rector,university | university head |  | rectorate,university,university head,,,,0,0,no_signal,no_signal,unclassified,education,,,university | university head | | rectorate university university head nan
+head teacher, | director -> school teacher -> department chief -> education manager -> chief manager -> leader of organization -> teacher -> educator -> pedagogue -> manager -> educational personnel -> professional services manager |  | ,,director -> school teacher -> department chief -> education manager -> chief manager -> leader of organization -> teacher -> educator -> pedagogue -> manager -> educational personnel -> professional services manager,,,,0,0,no_signal,no_signal,unclassified,education,,,| director -> school teacher -> department chief -> education manager -> chief manager -> leader of organization -> teacher -> educator -> pedagogue -> manager -> educational personnel -> professional services manager | | nan director -> school teacher -> department chief -> education manager -> chief manager -> leader of organization -> teacher -> educator -> pedagogue -> manager -> educational personnel -> professional services manager nan
+president of columbia university,university | rector -> university head |  | rectorate,university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,university | rector -> university head | | rectorate university rector -> university head nan
+vicar apostolic,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+grand master, | director -> chief manager -> leader of organization |  | grand lodge,,director -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> chief manager -> leader of organization | | grand lodge nan director -> chief manager -> leader of organization nan
+vice president, | official -> deputy -> officer -> public office -> professional -> q3827976 -> leader |  | ,,official -> deputy -> officer -> public office -> professional -> q3827976 -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> deputy -> officer -> public office -> professional -> q3827976 -> leader | | nan official -> deputy -> officer -> public office -> professional -> q3827976 -> leader nan || | deputy -> officer -> q3827976 -> leader | | nan deputy -> officer -> q3827976 -> leader nan
+roman catholic bishop of cincinnati,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+clerk, | secretary -> white-collar worker -> clerk |  | ,,secretary -> white-collar worker -> clerk,,,,0,0,no_signal,no_signal,unclassified,,,,| secretary -> white-collar worker -> clerk | | nan secretary -> white-collar worker -> clerk nan || | white-collar worker -> general office clerks -> employee -> general office clerks | | nan white-collar worker -> general office clerks -> employee -> general office clerks nan
+president of harvard university,harvard university -> university | rector |  | rectorate,harvard university -> university,rector,,,,0,0,no_signal,no_signal,unclassified,education,,,harvard university -> university | rector | | rectorate harvard university -> university rector nan
+titular archbishop,"catholic church hierarchy | titular bishop -> archbishop ad personam -> episcopal title -> catholic archbishop -> catholic bishop -> title -> title of authority -> ecclesiastical occupation -> elective office -> christian religious occupation -> archbishop |  | titular see, catholic archdiocese",catholic church hierarchy,titular bishop -> archbishop ad personam -> episcopal title -> catholic archbishop -> catholic bishop -> title -> title of authority -> ecclesiastical occupation -> elective office -> christian religious occupation -> archbishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy | titular bishop -> archbishop ad personam -> episcopal title -> catholic archbishop -> catholic bishop -> title -> title of authority -> ecclesiastical occupation -> elective office -> christian religious occupation -> archbishop | | titular see, catholic archdiocese catholic church hierarchy titular bishop -> archbishop ad personam -> episcopal title -> catholic archbishop -> catholic bishop -> title -> title of authority -> ecclesiastical occupation -> elective office -> christian religious occupation -> archbishop nan"
+president of jefferson college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of gonzaga college high school,"university | rector -> university head |  | gonzaga college high school, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | gonzaga college high school, rectorate university rector -> university head nan"
+parson,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+principal of the princeton theological seminary,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+confessor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american medical association, |  |  | american medical association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american medical association nan nan nan
+master of novices,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+presiding patriarch,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of boston,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+diocesan administrator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+warden of sing sing prison, |  |  | sing sing,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | sing sing nan nan nan
+diocesan bishop,"clergy -> secular clergy | bishop -> pastor -> ordinary -> diocesan clergyman -> head of a diocese -> presbyter |  | eparchy, diocese, ordinariate",clergy -> secular clergy,bishop -> pastor -> ordinary -> diocesan clergyman -> head of a diocese -> presbyter,,,,0,0,no_signal,no_signal,unclassified,religious,,,"clergy -> secular clergy | bishop -> pastor -> ordinary -> diocesan clergyman -> head of a diocese -> presbyter | | eparchy, diocese, ordinariate clergy -> secular clergy bishop -> pastor -> ordinary -> diocesan clergyman -> head of a diocese -> presbyter nan"
+editor-in-chief,editorial team | editing staff -> newspaper editor |  | ,editorial team,editing staff -> newspaper editor,,,,0,0,no_signal,no_signal,unclassified,media,,,editorial team | editing staff -> newspaper editor | | editorial team editing staff -> newspaper editor nan
+president of the american psychiatric association, |  |  | american psychiatric association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american psychiatric association nan nan nan
+university president,"university | president -> corporate title -> academic administrator -> university chief executive |  | organization, enterprise",university,president -> corporate title -> academic administrator -> university chief executive,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | president -> corporate title -> academic administrator -> university chief executive | | organization, enterprise university president -> corporate title -> academic administrator -> university chief executive nan"
+traditional leader or chief," | ruler -> legislators and senior officials -> governing body -> leader -> chief executives, senior officials and legislators |  | ",,"ruler -> legislators and senior officials -> governing body -> leader -> chief executives, senior officials and legislators",,,,0,0,no_signal,no_signal,unclassified,,,,"| ruler -> legislators and senior officials -> governing body -> leader -> chief executives, senior officials and legislators | | nan ruler -> legislators and senior officials -> governing body -> leader -> chief executives, senior officials and legislators nan"
+secretary, | officer -> leader |  | ,,officer -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| officer -> leader | | nan officer -> leader nan || | white-collar worker -> clerk -> employee -> general office clerks | | nan white-collar worker -> clerk -> employee -> general office clerks nan
+librarian,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of oberlin college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of the college of the holy cross,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+list of presidents of brown university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+reformer, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+cleric,clergy | religious figure |  | ,clergy,religious figure,,,,0,0,no_signal,no_signal,unclassified,religious,,,clergy | religious figure | | clergy religious figure nan
+roman catholic bishop of marquette,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+professor emeritus, | professor -> emeritus faculty member -> university teacher -> research fellow -> emeritus -> academic |  | ,,professor -> emeritus faculty member -> university teacher -> research fellow -> emeritus -> academic,,,,0,0,no_signal,no_signal,unclassified,education,,,| professor -> emeritus faculty member -> university teacher -> research fellow -> emeritus -> academic | | nan professor -> emeritus faculty member -> university teacher -> research fellow -> emeritus -> academic nan
+fence viewer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+botanist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+assistant counselor in the first presidency,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+assistant president of the church,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+first counselor in the first presidency,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of cincinnati,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+sandy hook pilot,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+religious leader,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+general counsel of lot, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+topographer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+geographer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+apostle, | religious leader -> religious figure -> leader of organization |  | ,,religious leader -> religious figure -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,religious,,,| religious leader -> religious figure -> leader of organization | | nan religious leader -> religious figure -> leader of organization nan
+president of santa clara university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+state surgeon general,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+official,public administration -> civil service | public office -> professional -> position |  | ,public administration -> civil service,public office -> professional -> position,,,,0,0,no_signal,no_signal,unclassified,,,,public administration -> civil service | public office -> professional -> position | | public administration -> civil service public office -> professional -> position nan
+school superintendent, | superintendent -> executive -> academic administrator |  | ,,superintendent -> executive -> academic administrator,,,,0,0,no_signal,no_signal,unclassified,education,,,| superintendent -> executive -> academic administrator | | nan superintendent -> executive -> academic administrator nan
+auditor, | accountant -> tax advisor -> finance professional |  | ,,accountant -> tax advisor -> finance professional,,,,0,0,no_signal,no_signal,unclassified,,,,| accountant -> tax advisor -> finance professional | | nan accountant -> tax advisor -> finance professional nan
+commissioner, | functionary -> legal person -> worker -> person or organization |  | commission,,functionary -> legal person -> worker -> person or organization,,,,0,0,no_signal,no_signal,unclassified,,,,| functionary -> legal person -> worker -> person or organization | | commission nan functionary -> legal person -> worker -> person or organization nan || | | | nan nan nan
+chief clerk, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of howard university,"university | rector -> university head |  | howard university, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | howard university, rectorate university rector -> university head nan"
+president of the american museum of natural history, |  |  | american museum of natural history,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american museum of natural history nan nan nan
+emeritus archbishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic bishop of st. louis,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+principal chief of the cherokee nation,state | head of state -> public office -> statesperson -> leader |  | ,state,head of state -> public office -> statesperson -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,state | head of state -> public office -> statesperson -> leader | | state head of state -> public office -> statesperson -> leader nan
+cornell university board of trustees, |  | cornell university | ,,,cornell university,,,0,0,no_signal,no_signal,unclassified,education,,,| | cornell university | nan nan cornell university
+eliot professor of greek literature, |  | harvard university | ,,,harvard university,,,0,0,no_signal,no_signal,unclassified,education,,,| | harvard university | nan nan harvard university
+president of fordham university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of vassar college, |  |  | vassar college,,,,,,0,0,no_signal,no_signal,unclassified,education,,,| | | vassar college nan nan nan
+member of the riksdag of the estates,riksdag of the estates |  |  | ,riksdag of the estates,,,,,0,0,no_signal,no_signal,unclassified,,,,riksdag of the estates | | | riksdag of the estates nan nan
+patriarch,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+regius professor of zoology,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+chaplain, | priest -> cleric -> clergyman |  | ,,priest -> cleric -> clergyman,,,,0,0,no_signal,no_signal,unclassified,religious,,,| priest -> cleric -> clergyman | | nan priest -> cleric -> clergyman nan
+member,membership organization | legal person |  | ,membership organization,legal person,,,,0,0,no_signal,no_signal,unclassified,,,,membership organization | legal person | | membership organization legal person nan
+newspaper proprietor, | businessperson -> publisher -> newspaperperson -> business and administration professionals -> media proprietor -> publisher -> media profession |  | ,,businessperson -> publisher -> newspaperperson -> business and administration professionals -> media proprietor -> publisher -> media profession,,,,0,0,no_signal,no_signal,unclassified,media,,,| businessperson -> publisher -> newspaperperson -> business and administration professionals -> media proprietor -> publisher -> media profession | | nan businessperson -> publisher -> newspaperperson -> business and administration professionals -> media proprietor -> publisher -> media profession nan
+abbot,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+perkins professorship of astronomy and mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+cardinal,college of cardinals -> catholic church hierarchy -> government of the catholic church -> catholic clergy | prince -> catholic cleric |  | cardinal title,college of cardinals -> catholic church hierarchy -> government of the catholic church -> catholic clergy,prince -> catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,college of cardinals -> catholic church hierarchy -> government of the catholic church -> catholic clergy | prince -> catholic cleric | | cardinal title college of cardinals -> catholic church hierarchy -> government of the catholic church -> catholic clergy prince -> catholic cleric nan
+chief of police,police -> state -> local government -> police unit | police officer -> leader of organization |  | q132145166,police -> state -> local government -> police unit,police officer -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,police -> state -> local government -> police unit | police officer -> leader of organization | | q132145166 police -> state -> local government -> police unit police officer -> leader of organization nan
+president of wheaton college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+emperor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chair of the republican national committee,republican national committee -> republican party |  |  | ,republican national committee -> republican party,,,,,0,0,no_signal,no_signal,unclassified,,,,republican national committee -> republican party | | | republican national committee -> republican party nan nan
+president of the national education association, |  |  | national education association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | national education association nan nan nan
+president of the geological society of america,geological society of america |  |  | ,geological society of america,,,,,0,0,no_signal,no_signal,unclassified,,,,geological society of america | | | geological society of america nan nan
+vice president of the confederate states of america, | vice president -> official -> deputy -> officer |  | ,,vice president -> official -> deputy -> officer,,,,0,0,no_signal,no_signal,unclassified,,,,| vice president -> official -> deputy -> officer | | nan vice president -> official -> deputy -> officer nan
+engineer, | worker -> person with an activity -> proto-agent |  | ,,worker -> person with an activity -> proto-agent,,,,0,0,no_signal,no_signal,unclassified,,,,| worker -> person with an activity -> proto-agent | | nan worker -> person with an activity -> proto-agent nan
+assayer, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+superintendent, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,"| | | nan nan nan || | christian minister -> superintendent -> clergyman -> christian cleric -> executive -> academic administrator | | kirchenkreis, q134964262 nan christian minister -> superintendent -> clergyman -> christian cleric -> executive -> academic administrator nan"
+dean,academia | director -> university teacher -> academic -> academic administrator -> education manager -> chief manager -> leader of organization -> teacher -> scientist -> cadre -> scholar |  | ,academia,director -> university teacher -> academic -> academic administrator -> education manager -> chief manager -> leader of organization -> teacher -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | director -> university teacher -> academic -> academic administrator -> education manager -> chief manager -> leader of organization -> teacher -> scientist -> cadre -> scholar | | academia director -> university teacher -> academic -> academic administrator -> education manager -> chief manager -> leader of organization -> teacher -> scientist -> cadre -> scholar nan
+roman catholic archbishop of philadelphia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+candidate,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+priest,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+bishop of newark,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+catholic archbishop,"catholic church hierarchy -> catholic clergy -> government of the catholic church | archbishop -> catholic bishop |  | catholic archdiocese, archdiocese, archeparchy, diocese of the catholic church",catholic church hierarchy -> catholic clergy -> government of the catholic church,archbishop -> catholic bishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> catholic clergy -> government of the catholic church | archbishop -> catholic bishop | | catholic archdiocese, archdiocese, archeparchy, diocese of the catholic church catholic church hierarchy -> catholic clergy -> government of the catholic church archbishop -> catholic bishop nan"
+assistant adjutant-general, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+superior general,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief rabbi,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of loyola marymount university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+visitor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the university of san francisco,"university | rector -> university head |  | university of san francisco, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | university of san francisco, rectorate university rector -> university head nan"
+resident minister,legation | head of mission |  | ,legation,head of mission,,,,0,0,no_signal,no_signal,unclassified,,,,legation | head of mission | | legation head of mission nan
+parochus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+editor of the truth seeker,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+rector of woodstock college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+women's rights activist, | human rights defender -> political activist |  | ,,human rights defender -> political activist,,,,0,0,no_signal,no_signal,unclassified,,,,| human rights defender -> political activist | | nan human rights defender -> political activist nan
+first lady,first family -> monarchy -> aristocracy | woman -> consort -> first spouse |  | ,first family -> monarchy -> aristocracy,woman -> consort -> first spouse,,,,0,0,no_signal,no_signal,unclassified,,,,first family -> monarchy -> aristocracy | woman -> consort -> first spouse | | first family -> monarchy -> aristocracy woman -> consort -> first spouse nan
+professor of pastoral theology and sacred rhetoric,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of northwestern university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+shepherd of the lambs,the lambs |  |  | ,the lambs,,,,,0,0,no_signal,no_signal,unclassified,,,,the lambs | | | the lambs nan nan
+teacher,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american association for the advancement of science,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+board of directors member,board of directors | board member |  | ,board of directors,board member,,,,0,0,no_signal,no_signal,unclassified,,,,board of directors | board member | | board of directors board member nan
+chancellor and president of syracuse university,"university | rector -> university head |  | syracuse university, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | syracuse university, rectorate university rector -> university head nan"
+full professor,academic achievement -> academia | teacher -> academic degree -> university teacher -> academic -> educator -> school staff -> intangible asset -> award -> qualification |  | ,academic achievement -> academia,teacher -> academic degree -> university teacher -> academic -> educator -> school staff -> intangible asset -> award -> qualification,,,,0,0,no_signal,no_signal,unclassified,education,,,academic achievement -> academia | teacher -> academic degree -> university teacher -> academic -> educator -> school staff -> intangible asset -> award -> qualification | | academic achievement -> academia teacher -> academic degree -> university teacher -> academic -> educator -> school staff -> intangible asset -> award -> qualification nan
+library curator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+elder (latter day saints),,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+missionary bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+freemason,freemasonry -> group of persons -> membership organization | person -> member |  | ,freemasonry -> group of persons -> membership organization,person -> member,,,,0,0,no_signal,no_signal,unclassified,,,,freemasonry -> group of persons -> membership organization | person -> member | | freemasonry -> group of persons -> membership organization person -> member nan
+grand wizard,ku klux klan |  |  | ,ku klux klan,,,,,0,0,no_signal,no_signal,unclassified,,,,ku klux klan | | | ku klux klan nan nan
+national park superintendent,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american library association, |  |  | american library association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american library association nan nan nan
+foreign minister," | minister -> public office -> senior government officials |  | foreign affairs ministry, ministry",,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,"| minister -> public office -> senior government officials | | foreign affairs ministry, ministry nan minister -> public office -> senior government officials nan"
+roman catholic archbishop of boston,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chief executive officer, | chief officer -> leader of organization -> director -> business executive -> leader |  | ,,chief officer -> leader of organization -> director -> business executive -> leader,,,,0,0,no_signal,no_signal,unclassified,business,,,| chief officer -> leader of organization -> director -> business executive -> leader | | nan chief officer -> leader of organization -> director -> business executive -> leader nan
+roman catholic bishop of omaha,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+vicar apostolic of brownsville,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+sachem of tammany hall,tammany hall |  |  | ,tammany hall,,,,,0,0,no_signal,no_signal,unclassified,,,,tammany hall | | | tammany hall nan nan
+roman catholic bishop of san antonio,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+boylston professorship of rhetoric and oratory,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+founder,philosophy | creator -> subject -> being |  | ,philosophy,creator -> subject -> being,,,,0,0,no_signal,no_signal,unclassified,,,,philosophy | creator -> subject -> being | | philosophy creator -> subject -> being nan
+collector of the port of wilmington, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of boston college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+bank manager, | director -> tradesperson -> chief manager -> leader of organization -> worker -> specialist -> trader -> manual worker |  | ,,director -> tradesperson -> chief manager -> leader of organization -> worker -> specialist -> trader -> manual worker,,,,0,0,no_signal,no_signal,unclassified,business,,,| director -> tradesperson -> chief manager -> leader of organization -> worker -> specialist -> trader -> manual worker | | nan director -> tradesperson -> chief manager -> leader of organization -> worker -> specialist -> trader -> manual worker nan
+director, | chief manager -> leader of organization -> manager -> leader |  | ,,chief manager -> leader of organization -> manager -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| chief manager -> leader of organization -> manager -> leader | | nan chief manager -> leader of organization -> manager -> leader nan || | artist -> manager -> creator -> person -> creator -> proto-agent | | nan artist -> manager -> creator -> person -> creator -> proto-agent nan
+chief of the san francisco police department,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+corporation counsel, | general counsel -> chief officer -> corporate lawyer |  | ,,general counsel -> chief officer -> corporate lawyer,,,,0,0,no_signal,no_signal,unclassified,law,,,| general counsel -> chief officer -> corporate lawyer | | nan general counsel -> chief officer -> corporate lawyer nan
+jesuit provincial superior,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ship captain,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+auxiliary bishop,"catholic church hierarchy -> clergy -> catholic clergy -> government of the catholic church | bishop -> catholic bishop -> titular bishop -> vicar general -> assistant |  | eparchy, diocese, diocese of the catholic church, titular see, general vicariate",catholic church hierarchy -> clergy -> catholic clergy -> government of the catholic church,bishop -> catholic bishop -> titular bishop -> vicar general -> assistant,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> clergy -> catholic clergy -> government of the catholic church | bishop -> catholic bishop -> titular bishop -> vicar general -> assistant | | eparchy, diocese, diocese of the catholic church, titular see, general vicariate catholic church hierarchy -> clergy -> catholic clergy -> government of the catholic church bishop -> catholic bishop -> titular bishop -> vicar general -> assistant nan"
+minister of finance,council of ministers -> finance ministry | finance minister |  | ,council of ministers -> finance ministry,finance minister,,,,0,0,no_signal,no_signal,unclassified,,,,council of ministers -> finance ministry | finance minister | | council of ministers -> finance ministry finance minister nan || iraqi council of ministers -> finance ministry | finance minister | | ministry of finance (iraq) iraqi council of ministers -> finance ministry finance minister nan || cabinet of afghanistan -> finance ministry | finance minister | | ministry of finance cabinet of afghanistan -> finance ministry finance minister nan
+warden of elmira correctional facility,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of providence,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+museum director," | director -> museum administrator -> glam director -> chief manager -> leader of organization -> administrator |  | museum, glam",,director -> museum administrator -> glam director -> chief manager -> leader of organization -> administrator,,,,0,0,no_signal,no_signal,unclassified,,,,"| director -> museum administrator -> glam director -> chief manager -> leader of organization -> administrator | | museum, glam nan director -> museum administrator -> glam director -> chief manager -> leader of organization -> administrator nan"
+principal,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+cook,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of la crosse,"catholic church hierarchy -> catholic clergy -> latin catholic clergy | catholic bishop -> diocesan bishop -> ordinary -> suffragan bishop -> latin catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric |  | roman catholic diocese of la crosse, diocese of the catholic church, eparchy, diocese, ordinariate, suffragan diocese",catholic church hierarchy -> catholic clergy -> latin catholic clergy,catholic bishop -> diocesan bishop -> ordinary -> suffragan bishop -> latin catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> catholic clergy -> latin catholic clergy | catholic bishop -> diocesan bishop -> ordinary -> suffragan bishop -> latin catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric | | roman catholic diocese of la crosse, diocese of the catholic church, eparchy, diocese, ordinariate, suffragan diocese catholic church hierarchy -> catholic clergy -> latin catholic clergy catholic bishop -> diocesan bishop -> ordinary -> suffragan bishop -> latin catholic bishop -> bishop -> catholic priest -> pastor -> christian minister -> catholic cleric nan"
+episcopalian bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+master of jephtha masonic lodge no. 494,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of the metropolitan museum of art, |  |  | metropolitan museum of art,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | metropolitan museum of art nan nan nan
+president of the national league, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+minister for mines, | minister -> public office -> senior government officials |  | ministry,,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,| minister -> public office -> senior government officials | | ministry nan minister -> public office -> senior government officials nan
+president of the university of notre dame,university of notre dame -> university | rector |  | rectorate,university of notre dame -> university,rector,,,,0,0,no_signal,no_signal,unclassified,education,,,university of notre dame -> university | rector | | rectorate university of notre dame -> university rector nan
+roman catholic bishop of detroit,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+vestryman,vestry |  |  | ,vestry,,,,,0,0,no_signal,no_signal,unclassified,,,,vestry | | | vestry nan nan
+dean of georgetown university law center, | dean -> director -> university teacher -> academic -> academic administrator -> education manager |  | georgetown university law center,,dean -> director -> university teacher -> academic -> academic administrator -> education manager,,,,0,0,no_signal,no_signal,unclassified,education,,,| dean -> director -> university teacher -> academic -> academic administrator -> education manager | | georgetown university law center nan dean -> director -> university teacher -> academic -> academic administrator -> education manager nan
+minister of war,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+christian minister,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+the albany academy,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the amateur athletic union, | amateur athletic union |  | ,,amateur athletic union,,,,0,0,no_signal,no_signal,unclassified,,,,| amateur athletic union | | nan amateur athletic union nan
+president of the library journal,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of dubuque,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the hartford international university for religion and peace,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+commissioner of labor statistics, |  |  | bureau of labor statistics,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | bureau of labor statistics nan nan nan
+president of the american statistical association, |  |  | american statistical association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american statistical association nan nan nan
+president of the american sociological association, |  |  | american sociological association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american sociological association nan nan nan
+correspondent,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+lecturer,academia | teacher -> university teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar |  | ,academia,teacher -> university teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | teacher -> university teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar | | academia teacher -> university teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar nan
+president of the american psychological association, |  |  | american psychological association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american psychological association nan nan nan
+president of the american philatelic society, |  |  | american philatelic society,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american philatelic society nan nan nan
+chief of the los angeles police department,"police | chief of police -> police officer -> leader of organization |  | los angeles police department, q132145166",police,chief of police -> police officer -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,"police | chief of police -> police officer -> leader of organization | | los angeles police department, q132145166 police chief of police -> police officer -> leader of organization nan"
+president of the princeton theological seminary,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of princeton university,princeton university -> university | rector |  | rectorate,princeton university -> university,rector,,,,0,0,no_signal,no_signal,unclassified,education,,,princeton university -> university | rector | | rectorate princeton university -> university rector nan
+provost,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of milwaukee,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+superintendent of yosemite national park,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+lawyer, | jurist -> professional |  | ,,jurist -> professional,,,,0,0,no_signal,no_signal,unclassified,law,,,| jurist -> professional | | nan jurist -> professional nan
+civil rights advocate, | human rights defender -> political activist |  | ,,human rights defender -> political activist,,,,0,0,no_signal,no_signal,unclassified,,,,| human rights defender -> political activist | | nan human rights defender -> political activist nan
+roman catholic archbishop of santa fe," | ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop |  | roman catholic archdiocese of santa fe, ecclesiastical province of santa fe, ordinariate, roman catholic metropolitan archdiocese",,ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"| ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop | | roman catholic archdiocese of santa fe, ecclesiastical province of santa fe, ordinariate, roman catholic metropolitan archdiocese nan ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop nan"
+roman catholic bishop of tucson,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+co-founder, | founder -> creator |  | ,,founder -> creator,,,,0,0,no_signal,no_signal,unclassified,,,,| founder -> creator | | nan founder -> creator nan
+roman catholic archbishop of galveston–houston,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+king's counsel,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of monterey-los angeles,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+adviser, | consultant -> white-collar worker -> services and sales worker |  | ,,consultant -> white-collar worker -> services and sales worker,,,,0,0,no_signal,no_signal,unclassified,,,,| consultant -> white-collar worker -> services and sales worker | | nan consultant -> white-collar worker -> services and sales worker nan
+deputy, | q3827976 |  | ,,q3827976,,,,0,0,no_signal,no_signal,unclassified,,,,| q3827976 | | nan q3827976 nan || lower house -> bicameral legislature -> parliament -> parliamentary committee -> legislature | member of parliament -> legislator | | lower house -> bicameral legislature -> parliament -> parliamentary committee -> legislature member of parliament -> legislator nan
+roman catholic bishop of buffalo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of messene,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+bishop of cebu,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+assistant, | worker -> q56260328 -> person with an activity -> proto-agent |  | ,,worker -> q56260328 -> person with an activity -> proto-agent,,,,0,0,no_signal,no_signal,unclassified,,,,| worker -> q56260328 -> person with an activity -> proto-agent | | nan worker -> q56260328 -> person with an activity -> proto-agent nan
+conductor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+music director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prefect,officialdom | politician -> civil servant -> professional -> juridical person -> bureaucrat -> official -> government employee |  | ,officialdom,politician -> civil servant -> professional -> juridical person -> bureaucrat -> official -> government employee,,,,0,0,no_signal,no_signal,unclassified,,,,officialdom | politician -> civil servant -> professional -> juridical person -> bureaucrat -> official -> government employee | | officialdom politician -> civil servant -> professional -> juridical person -> bureaucrat -> official -> government employee nan
+minister of public works,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister of education,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister controlling northern territory,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+librarian of the boston public library,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of fargo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+register of copyrights,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+assistant secretary, | secretary -> deputy -> senior government officials -> officer -> q3827976 -> civil servant -> legislators and senior officials |  | deputy ministry,,secretary -> deputy -> senior government officials -> officer -> q3827976 -> civil servant -> legislators and senior officials,,,,0,0,no_signal,no_signal,unclassified,,,,| secretary -> deputy -> senior government officials -> officer -> q3827976 -> civil servant -> legislators and senior officials | | deputy ministry nan secretary -> deputy -> senior government officials -> officer -> q3827976 -> civil servant -> legislators and senior officials nan || | | | nan nan nan
+metropolitan archbishop of manila,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of actors equity association, |  |  | actors' equity association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | actors' equity association nan nan nan
+curator, | museologist -> museum professional -> humanities scholar -> employee of a public institution |  | ,,museologist -> museum professional -> humanities scholar -> employee of a public institution,,,,0,0,no_signal,no_signal,unclassified,education,,,| museologist -> museum professional -> humanities scholar -> employee of a public institution | | nan museologist -> museum professional -> humanities scholar -> employee of a public institution nan
+bâtonnier de montréal,quebec law -> bar of montreal -> bar of quebec | bâtonnier -> bâtonnier du québec |  | ,quebec law -> bar of montreal -> bar of quebec,bâtonnier -> bâtonnier du québec,,,,0,0,no_signal,no_signal,unclassified,,,,quebec law -> bar of montreal -> bar of quebec | bâtonnier -> bâtonnier du québec | | quebec law -> bar of montreal -> bar of quebec bâtonnier -> bâtonnier du québec nan
+deputy lieutenant,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+superior,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the linguistic society of america,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+finance minister,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of savannah state university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+suffragan bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic bishop of dallas,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic archbishop of new orleans,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the alexander hamilton institute,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the royal society, |  |  | royal society,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | royal society nan nan nan
+deputy head teacher,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate professor,academia | university teacher -> academic -> teacher -> scientist -> cadre -> scholar |  | ,academia,university teacher -> academic -> teacher -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | university teacher -> academic -> teacher -> scientist -> cadre -> scholar | | academia university teacher -> academic -> teacher -> scientist -> cadre -> scholar nan
+president of the american society of civil engineers,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of san francisco,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+commissioner of yukon,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+heir presumptive, | heir to the throne -> nobility -> heir |  | ,,heir to the throne -> nobility -> heir,,,,0,0,no_signal,no_signal,unclassified,,,,| heir to the throne -> nobility -> heir | | nan heir to the throne -> nobility -> heir nan
+police commissioner,police -> state -> local government -> police unit | police officer -> police rank -> senior government officials |  | ,police -> state -> local government -> police unit,police officer -> police rank -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,police -> state -> local government -> police unit | police officer -> police rank -> senior government officials | | police -> state -> local government -> police unit police officer -> police rank -> senior government officials nan
+bishop of jaro,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+ordinary professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+democratic party, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+transcriber,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+general superintendent of pillar of fire international,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of san antonio,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic bishop of rockford,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the american association for cancer research,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american league, |  |  | american league,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american league nan nan nan
+dean emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+national president of the boy scouts of america," | president -> manager -> leader of organization |  | national executive board of the boy scouts of america, organization, enterprise",,president -> manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,"| president -> manager -> leader of organization | | national executive board of the boy scouts of america, organization, enterprise nan president -> manager -> leader of organization nan"
+ceo of ford motor company, | chief executive officer -> chief officer -> leader of organization |  | q44294,,chief executive officer -> chief officer -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,business,,,| chief executive officer -> chief officer -> leader of organization | | q44294 nan chief executive officer -> chief officer -> leader of organization nan
+president of armour and company,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of helena,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the lehigh valley railroad,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of samuel huston college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+university teacher,academia | teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar |  | ,academia,teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar | | academia teacher -> academic -> educator -> school staff -> scientist -> cadre -> scholar nan
+dean of women,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+rosh yeshiva," | rabbi -> religious figure -> religious leader |  | yeshiva, yeshiva gedolah, yeshiva katana, q124606422",,rabbi -> religious figure -> religious leader,,,,0,0,no_signal,no_signal,unclassified,religious,,,"| rabbi -> religious figure -> religious leader | | yeshiva, yeshiva gedolah, yeshiva katana, q124606422 nan rabbi -> religious figure -> religious leader nan"
+bishop of nueva segovia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+archbishop ad personam,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+román catholic bishop of toledo (in america),,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of rca corporation, |  |  | rca corporation,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | rca corporation nan nan nan
+president of the institut de droit international,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of the institute for advanced study,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of grand rapids,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+director of art instruction,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+methodist bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+collaborator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+substitute,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american academy of religion,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of thagaste,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+king kleagle,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+senior status, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+roman catholic bishop of corpus christi,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+artist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the mineralogical society of america,mineralogical society of america -> international mineralogical association |  |  | ,mineralogical society of america -> international mineralogical association,,,,,0,0,no_signal,no_signal,unclassified,,,,mineralogical society of america -> international mineralogical association | | | mineralogical society of america -> international mineralogical association nan nan
+president of the church, | president of the church -> religious leader -> religious figure -> leader of organization |  | the church of jesus christ of latter-day saints,,president of the church -> religious leader -> religious figure -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,religious,,,| president of the church -> religious leader -> religious figure -> leader of organization | | the church of jesus christ of latter-day saints nan president of the church -> religious leader -> religious figure -> leader of organization nan
+president of the quorum of the twelve apostles, |  |  | quorum of the twelve apostles,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | quorum of the twelve apostles nan nan nan
+trustee of rutgers university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+principal of the seminary west of the suwannee river,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairman of the democratic national committee, |  |  | democratic national committee,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | democratic national committee nan nan nan
+acting president, | president -> acting -> head of state -> politician -> ruler -> temporary -> substitute |  | state,,president -> acting -> head of state -> politician -> ruler -> temporary -> substitute,,,,0,0,no_signal,no_signal,unclassified,,,,| president -> acting -> head of state -> politician -> ruler -> temporary -> substitute | | state nan president -> acting -> head of state -> politician -> ruler -> temporary -> substitute nan
+president of rice university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+ifla president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+regent,state | head of state -> ruler -> public office -> statesperson -> leader |  | ,state,head of state -> ruler -> public office -> statesperson -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,state | head of state -> ruler -> public office -> statesperson -> leader | | state head of state -> ruler -> public office -> statesperson -> leader nan
+emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of sacramento,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+composer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+relief society president, |  |  | relief society general board,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | relief society general board nan nan nan
+office of alien property custodian,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+envoy,legation | diplomat -> head of mission -> plenipotentiary |  | ,legation,diplomat -> head of mission -> plenipotentiary,,,,0,0,no_signal,no_signal,unclassified,,,,legation | diplomat -> head of mission -> plenipotentiary | | legation diplomat -> head of mission -> plenipotentiary nan
+roman catholic archbishop of chicago,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+cardinal priest,college of cardinals -> catholic church hierarchy | cardinal -> prince -> catholic cleric |  | cardinal title,college of cardinals -> catholic church hierarchy,cardinal -> prince -> catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,college of cardinals -> catholic church hierarchy | cardinal -> prince -> catholic cleric | | cardinal title college of cardinals -> catholic church hierarchy cardinal -> prince -> catholic cleric nan
+president of towson university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of the american historical association,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+athletic director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+solicitor, | lawyer -> jurist |  | ,,lawyer -> jurist,,,,0,0,no_signal,no_signal,unclassified,law,,,| lawyer -> jurist | | nan lawyer -> jurist nan
+national commander of the american legion, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+guardian of the bahá’í faith,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+guardian of the orthodox bahá’ís,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister,public administration -> civil service | public office -> senior government officials -> position |  | ministry,public administration -> civil service,public office -> senior government officials -> position,,,,0,0,no_signal,no_signal,unclassified,,,,public administration -> civil service | public office -> senior government officials -> position | | ministry public administration -> civil service public office -> senior government officials -> position nan
+register of the treasury,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of los angeles and san diego,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic archbishop of los angeles,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+reading clerk, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+anglican bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the world bank group," | president -> manager -> leader of organization |  | organization, enterprise",,president -> manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,business,,,"| president -> manager -> leader of organization | | organization, enterprise nan president -> manager -> leader of organization nan"
+chief of the us coast and geodetic survey,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairperson of the kuomintang,political party | party leader -> politician -> leader |  | kuomintang,political party,party leader -> politician -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,political party | party leader -> politician -> leader | | kuomintang political party party leader -> politician -> leader nan
+editor, | author -> creator |  | ,,author -> creator,,,,0,0,no_signal,no_signal,unclassified,media,,,| author -> creator | | nan author -> creator nan
+president graduate women international,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+college head,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+solicitor general,public administration -> civil service | jurist -> public office -> professional -> position |  | ,public administration -> civil service,jurist -> public office -> professional -> position,,,,0,0,no_signal,no_signal,unclassified,,,,public administration -> civil service | jurist -> public office -> professional -> position | | public administration -> civil service jurist -> public office -> professional -> position nan
+director general, | executive -> chief officer -> professional -> manager -> leader of organization -> director -> business executive |  | ,,executive -> chief officer -> professional -> manager -> leader of organization -> director -> business executive,,,,0,0,no_signal,no_signal,unclassified,,,,| executive -> chief officer -> professional -> manager -> leader of organization -> director -> business executive | | nan executive -> chief officer -> professional -> manager -> leader of organization -> director -> business executive nan
+supreme knight of the knights of columbus,knights of columbus |  |  | ,knights of columbus,,,,,0,0,no_signal,no_signal,unclassified,,,,knights of columbus | | | knights of columbus nan nan
+counsel, | jurist -> consultant -> professional -> white-collar worker -> services and sales worker |  | ,,jurist -> consultant -> professional -> white-collar worker -> services and sales worker,,,,0,0,no_signal,no_signal,unclassified,,,,| jurist -> consultant -> professional -> white-collar worker -> services and sales worker | | nan jurist -> consultant -> professional -> white-collar worker -> services and sales worker nan
+leader of the opposition, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan || | leader of the opposition | | nan leader of the opposition nan || hellenic parliament | | | hellenic parliament nan nan
+party leader,political party | politician -> leader |  | ,political party,politician -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,political party | politician -> leader | | political party politician -> leader nan
+deputy prime minister, | minister -> deputy head -> public office -> senior government officials -> supervisor -> deputy |  | ministry,,minister -> deputy head -> public office -> senior government officials -> supervisor -> deputy,,,,0,0,no_signal,no_signal,unclassified,,,,| minister -> deputy head -> public office -> senior government officials -> supervisor -> deputy | | ministry nan minister -> deputy head -> public office -> senior government officials -> supervisor -> deputy nan
+supervisor, | work colleague -> manager -> worker -> companion -> person |  | ,,work colleague -> manager -> worker -> companion -> person,,,,0,0,no_signal,no_signal,unclassified,,,,| work colleague -> manager -> worker -> companion -> person | | nan work colleague -> manager -> worker -> companion -> person nan
+imperial wizard,ku klux klan |  |  | ,ku klux klan,,,,,0,0,no_signal,no_signal,unclassified,,,,ku klux klan | | | ku klux klan nan nan
+state superintendent of public instruction, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+rebbe,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the baseball writers' association of america,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of tillotson college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+rabbi,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+assistant director, | director -> director -> chief manager -> leader of organization -> artist -> manager -> creator |  | ,,director -> director -> chief manager -> leader of organization -> artist -> manager -> creator,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> director -> chief manager -> leader of organization -> artist -> manager -> creator | | nan director -> director -> chief manager -> leader of organization -> artist -> manager -> creator nan
+roman catholic archbishop of detroit,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of sag," | president -> manager -> leader of organization |  | screen actors guild, organization, enterprise",,president -> manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,"| president -> manager -> leader of organization | | screen actors guild, organization, enterprise nan president -> manager -> leader of organization nan"
+coadjutor apostolic vicar,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+general counsel, | chief officer -> corporate lawyer -> director -> business executive -> lawyer |  | ,,chief officer -> corporate lawyer -> director -> business executive -> lawyer,,,,0,0,no_signal,no_signal,unclassified,law,,,| chief officer -> corporate lawyer -> director -> business executive -> lawyer | | nan chief officer -> corporate lawyer -> director -> business executive -> lawyer nan
+referee in bankruptcy, | official -> public office -> professional |  | ,,official -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,business,,,| official -> public office -> professional | | nan official -> public office -> professional nan
+bureaucrat,group of persons | person -> individual -> legal person -> being |  | ,group of persons,person -> individual -> legal person -> being,,,,0,0,no_signal,no_signal,unclassified,,,,group of persons | person -> individual -> legal person -> being | | group of persons person -> individual -> legal person -> being nan
+president of the division of history of science and technology,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of syracuse,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+président d'université,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+republican party, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of fairfield university,"university | rector -> university head |  | fairfield university, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | fairfield university, rectorate university rector -> university head nan"
+dean of the walsh school of foreign service, | dean -> director -> university teacher -> academic -> academic administrator -> education manager |  | walsh school of foreign service,,dean -> director -> university teacher -> academic -> academic administrator -> education manager,,,,0,0,no_signal,no_signal,unclassified,education,,,| dean -> director -> university teacher -> academic -> academic administrator -> education manager | | walsh school of foreign service nan dean -> director -> university teacher -> academic -> academic administrator -> education manager nan
+kilgore,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american numismatic society, |  |  | american numismatic society,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | american numismatic society nan nan nan
+minister of railways and canals, | minister -> public office -> senior government officials |  | ministry,,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,| minister -> public office -> senior government officials | | ministry nan minister -> public office -> senior government officials nan
+board of trustees, | panel -> statutory body -> commission -> committee -> governing body -> council |  | ,,panel -> statutory body -> commission -> committee -> governing body -> council,,,,0,0,no_signal,no_signal,unclassified,,,,| panel -> statutory body -> commission -> committee -> governing body -> council | | nan panel -> statutory body -> commission -> committee -> governing body -> council nan
+administrator,sociotechnical system | user -> director -> person -> role -> being |  | ,sociotechnical system,user -> director -> person -> role -> being,,,,0,0,no_signal,no_signal,unclassified,,,,sociotechnical system | user -> director -> person -> role -> being | | sociotechnical system user -> director -> person -> role -> being nan
+roman catholic bishop of ponce,"catholic church hierarchy -> latin catholic clergy | diocesan bishop -> ordinary -> latin catholic bishop -> bishop -> pastor -> diocesan clergyman -> head of a diocese -> presbyter -> catholic bishop -> roman catholic -> western bishop -> roman catholic cleric |  | roman catholic diocese of ponce, eparchy, diocese, ordinariate, diocese of the catholic church",catholic church hierarchy -> latin catholic clergy,diocesan bishop -> ordinary -> latin catholic bishop -> bishop -> pastor -> diocesan clergyman -> head of a diocese -> presbyter -> catholic bishop -> roman catholic -> western bishop -> roman catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,"catholic church hierarchy -> latin catholic clergy | diocesan bishop -> ordinary -> latin catholic bishop -> bishop -> pastor -> diocesan clergyman -> head of a diocese -> presbyter -> catholic bishop -> roman catholic -> western bishop -> roman catholic cleric | | roman catholic diocese of ponce, eparchy, diocese, ordinariate, diocese of the catholic church catholic church hierarchy -> latin catholic clergy diocesan bishop -> ordinary -> latin catholic bishop -> bishop -> pastor -> diocesan clergyman -> head of a diocese -> presbyter -> catholic bishop -> roman catholic -> western bishop -> roman catholic cleric nan"
+roman catholic bishop of monterey and fresno,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+diplomat, | statesperson -> official -> politician -> civil servant -> public office -> professional |  | ,,statesperson -> official -> politician -> civil servant -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| statesperson -> official -> politician -> civil servant -> public office -> professional | | nan statesperson -> official -> politician -> civil servant -> public office -> professional nan
+metropolitan,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of omaha,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+apostolic nuncio to haïti,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+apostolic nuncio to perú,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+scientific illustrator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of amarillo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+commissioner of accounts, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+président-directeur général," | chief executive officer -> president -> chief officer -> leader of organization -> manager |  | organization, enterprise",,chief executive officer -> president -> chief officer -> leader of organization -> manager,,,,0,0,no_signal,no_signal,unclassified,business,,,"| chief executive officer -> president -> chief officer -> leader of organization -> manager | | organization, enterprise nan chief executive officer -> president -> chief officer -> leader of organization -> manager nan"
+superintendent of mesa verde national park,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of san diego,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+typist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+research associate,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+education minister," | minister -> public office -> senior government officials |  | ministry of education, ministry",,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,"| minister -> public office -> senior government officials | | ministry of education, ministry nan minister -> public office -> senior government officials nan"
+president of the american university of beirut,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+sadleirian professor of pure mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+fielden chair of pure mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special agent,intelligence agency | intelligence agent -> person linked to the law |  | ,intelligence agency,intelligence agent -> person linked to the law,,,,0,0,no_signal,no_signal,unclassified,,,,intelligence agency | intelligence agent -> person linked to the law | | intelligence agency intelligence agent -> person linked to the law nan
+government agent,law enforcement agency | profession |  | ,law enforcement agency,profession,,,,0,0,no_signal,no_signal,unclassified,,,,law enforcement agency | profession | | law enforcement agency profession nan
+head of department,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+membro, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+apostolic prefect,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ceramicist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prorector of the university of oslo,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+prison warden,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+fiba president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+commissioner of the nba, |  |  | national basketball association,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | national basketball association nan nan nan
+minister of national defence,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the society of women engineers,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+grand dragon,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+legal counselor, | advocate -> attorney at law -> adviser -> lawyer -> jurist -> consultant |  | ,,advocate -> attorney at law -> adviser -> lawyer -> jurist -> consultant,,,,0,0,no_signal,no_signal,unclassified,law,,,| advocate -> attorney at law -> adviser -> lawyer -> jurist -> consultant | | nan advocate -> attorney at law -> adviser -> lawyer -> jurist -> consultant nan
+roman catholic archbishop of denver," | roman catholic metropolitan archbishop -> archbishop -> metropolitan -> diocesan bishop -> ordinary -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop |  | roman catholic archdiocese of denver, ecclesiastical province of denver, roman catholic metropolitan archdiocese",,roman catholic metropolitan archbishop -> archbishop -> metropolitan -> diocesan bishop -> ordinary -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"| roman catholic metropolitan archbishop -> archbishop -> metropolitan -> diocesan bishop -> ordinary -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop | | roman catholic archdiocese of denver, ecclesiastical province of denver, roman catholic metropolitan archdiocese nan roman catholic metropolitan archbishop -> archbishop -> metropolitan -> diocesan bishop -> ordinary -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop nan"
+roman catholic bishop of denver,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+assistant professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+professor of economics,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+bassoonist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+thomas a. scott professorship of mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of aftra,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate professor emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+instructional staff,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+intelligence officer,intelligence agency | intelligence agent -> spy -> person linked to the law |  | ,intelligence agency,intelligence agent -> spy -> person linked to the law,,,,0,0,no_signal,no_signal,unclassified,,,,intelligence agency | intelligence agent -> spy -> person linked to the law | | intelligence agency intelligence agent -> spy -> person linked to the law nan
+inspector general, | official -> public office -> professional |  | ,,official -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> public office -> professional | | nan official -> public office -> professional nan
+aide-de-camp, | secretary -> adjutant -> assistant -> white-collar worker -> clerk -> dienststellung -> worker -> q56260328 |  | ,,secretary -> adjutant -> assistant -> white-collar worker -> clerk -> dienststellung -> worker -> q56260328,,,,0,0,no_signal,no_signal,unclassified,,,,| secretary -> adjutant -> assistant -> white-collar worker -> clerk -> dienststellung -> worker -> q56260328 | | nan secretary -> adjutant -> assistant -> white-collar worker -> clerk -> dienststellung -> worker -> q56260328 nan
+chicago park commissioner,chicago park district |  |  | ,chicago park district,,,,,0,0,no_signal,no_signal,unclassified,,,,chicago park district | | | chicago park district nan nan
+chamberlain,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+commissioner of baseball," | sporting director -> manager |  | american league, national league, major league baseball",,sporting director -> manager,,,,0,0,no_signal,no_signal,unclassified,,,,"| sporting director -> manager | | american league, national league, major league baseball nan sporting director -> manager nan"
+roman catholic bishop of fairbanks,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minority leader, | politician -> leader of the opposition -> professional |  | ,,politician -> leader of the opposition -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| politician -> leader of the opposition -> professional | | nan politician -> leader of the opposition -> professional nan
+majority leader, | leader -> person |  | ,,leader -> person,,,,0,0,no_signal,no_signal,unclassified,,,,| leader -> person | | nan leader -> person nan
+dean of the notre dame law school,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+consultant, | white-collar worker -> services and sales worker -> employee -> professional |  | ,,white-collar worker -> services and sales worker -> employee -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| white-collar worker -> services and sales worker -> employee -> professional | | nan white-collar worker -> services and sales worker -> employee -> professional nan || | physician -> health professional | | nan physician -> health professional nan
+fighter pilot,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+anthropology teacher,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of ringling bros. and barnum & bailey circus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+quorum of the twelve apostles,mormonism | religious leader | the church of jesus christ of latter-day saints | ,mormonism,religious leader,the church of jesus christ of latter-day saints,,,0,0,no_signal,no_signal,unclassified,religious,,,mormonism | religious leader | the church of jesus christ of latter-day saints | mormonism religious leader the church of jesus christ of latter-day saints
+executive director,board of directors | chief executive officer -> board member -> chief officer -> leader of organization -> member -> administrator |  | ,board of directors,chief executive officer -> board member -> chief officer -> leader of organization -> member -> administrator,,,,0,0,no_signal,no_signal,unclassified,business,,,board of directors | chief executive officer -> board member -> chief officer -> leader of organization -> member -> administrator | | board of directors chief executive officer -> board member -> chief officer -> leader of organization -> member -> administrator nan
+president of the university of scranton,"university | rector -> university head |  | university of scranton, rectorate",university,rector -> university head,,,,0,0,no_signal,no_signal,unclassified,education,,,"university | rector -> university head | | university of scranton, rectorate university rector -> university head nan"
+campaign manager, | political campaign staff -> political adviser -> nonprofit administrator -> political staffer -> adviser -> consultant -> executive -> administrator |  | ,,political campaign staff -> political adviser -> nonprofit administrator -> political staffer -> adviser -> consultant -> executive -> administrator,,,,0,0,no_signal,no_signal,unclassified,,,,| political campaign staff -> political adviser -> nonprofit administrator -> political staffer -> adviser -> consultant -> executive -> administrator | | nan political campaign staff -> political adviser -> nonprofit administrator -> political staffer -> adviser -> consultant -> executive -> administrator nan
+functionary, | worker -> person with an activity -> proto-agent |  | ,,worker -> person with an activity -> proto-agent,,,,0,0,no_signal,no_signal,unclassified,,,,| worker -> person with an activity -> proto-agent | | nan worker -> person with an activity -> proto-agent nan
+member of the athens academy,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the academy of athens,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of huston-tillotson university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+roman catholic bishop of agaña,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+member of a board of education,board of education -> educational administrative structure | educator -> board member -> elective office |  | ,board of education -> educational administrative structure,educator -> board member -> elective office,,,,0,0,no_signal,no_signal,unclassified,education,,,board of education -> educational administrative structure | educator -> board member -> elective office | | board of education -> educational administrative structure educator -> board member -> elective office nan
+roman catholic archbishop of seattle,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+estonian government-in-exile, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+concertmaster,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+principal conductor of the ukrainian radio symphony orchestra,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairman of the navajo nation,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of methone,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president/vp of the art dealers association of america,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+artist-in-residence,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+corcoran college of art and design,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of the lutheran world federation,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+seat 22 of the académie française,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special referee, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+associate curator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the american guild of variety artists,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of bisica,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+category:professors,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+scientific aide,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+leader,group of persons | person -> individual -> legal person -> being |  | ,group of persons,person -> individual -> legal person -> being,,,,0,0,no_signal,no_signal,unclassified,,,,group of persons | person -> individual -> legal person -> being | | group of persons person -> individual -> legal person -> being nan
+medical director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special adviser, | adviser -> consultant |  | ,,adviser -> consultant,,,,0,0,no_signal,no_signal,unclassified,,,,| adviser -> consultant | | nan adviser -> consultant nan
+titular bishop of arba,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+publisher,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+seat 3 of the académie française,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+investigator, | knowledge worker -> worker |  | ,,knowledge worker -> worker,,,,0,0,no_signal,no_signal,unclassified,,,,| knowledge worker -> worker | | nan knowledge worker -> worker nan
+administrative assistant, | white-collar worker -> employee |  | ,,white-collar worker -> employee,,,,0,0,no_signal,no_signal,unclassified,,,,| white-collar worker -> employee | | nan white-collar worker -> employee nan
+politics of chongqing, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+boxing promoter,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+boxing trainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+deputy commissioner, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+committeemen and committeewomen, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+curator emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+bishop of fresno,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+director general of cern,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+opinion journalist,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+general secretariat of the organization of american states,organization of american states | general secretary |  | ,organization of american states,general secretary,,,,0,0,no_signal,no_signal,unclassified,,,,organization of american states | general secretary | | organization of american states general secretary nan
+director-general of unesco,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+museum technician,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+preparator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+precinct captain,political party |  |  | ,political party,,,,,0,0,no_signal,no_signal,unclassified,,,,political party | | | political party nan nan
+director-general of the international labour organization,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+bishop of arecibo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chief physician,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+plant physiologist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+james b. duke professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+roman catholic bishop of san angelo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chief of counsel for war crimes,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special inspector, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+roman catholic bishop of san juan de la maguana,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the jury at the cannes festival,cannes film festival |  |  | ,cannes film festival,,,,,0,0,no_signal,no_signal,unclassified,,,,cannes film festival | | | cannes film festival nan nan
+senior editor,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+director of the national clandestine service, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+roman catholic archbishop of gwangju,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of san josé state university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+cleveringa chair,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+abbess,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+library director," | librarian -> glam director -> information professional -> library personnel -> director |  | library, glam",,librarian -> glam director -> information professional -> library personnel -> director,,,,0,0,no_signal,no_signal,unclassified,,,,"| librarian -> glam director -> information professional -> library personnel -> director | | library, glam nan librarian -> glam director -> information professional -> library personnel -> director nan"
+archbishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of international association of volcanology and chemistry of the earth's interior,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+navajo code talker, | code talker -> radio operator |  | ,,code talker -> radio operator,,,,0,0,no_signal,no_signal,unclassified,,,,| code talker -> radio operator | | nan code talker -> radio operator nan
+chairperson of the board of trustees,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+coordinator, | leader -> referent -> person -> entity |  | ,,leader -> referent -> person -> entity,,,,0,0,no_signal,no_signal,unclassified,,,,| leader -> referent -> person -> entity | | nan leader -> referent -> person -> entity nan
+roman catholic bishop of honolulu,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+universal esperanto association committee member,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+fiba referee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+research fellow,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+executive secretary, | professional -> worker |  | ,,professional -> worker,,,,0,0,no_signal,no_signal,unclassified,,,,| professional -> worker | | nan professional -> worker nan
+honorary chairperson,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+executive, | professional -> manager -> leader of organization -> worker -> person -> leader |  | ,,professional -> manager -> leader of organization -> worker -> person -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| professional -> manager -> leader of organization -> worker -> person -> leader | | nan professional -> manager -> leader of organization -> worker -> person -> leader nan
+roman catholic archbishop of anchorage," | ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop |  | roman catholic archdiocese of anchorage, ordinariate, roman catholic metropolitan archdiocese",,ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"| ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop | | roman catholic archdiocese of anchorage, ordinariate, roman catholic metropolitan archdiocese nan ordinary -> roman catholic metropolitan archbishop -> presbyter -> archbishop -> metropolitan -> diocesan bishop -> catholic archbishop -> catholic metropolitan archbishop -> roman catholic archbishop nan"
+dean of students,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+undersecretary, | official -> q1643743 -> political appointee -> beamter -> public office -> professional -> q829989 -> civil servant |  | undersecretariat,,official -> q1643743 -> political appointee -> beamter -> public office -> professional -> q829989 -> civil servant,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> q1643743 -> political appointee -> beamter -> public office -> professional -> q829989 -> civil servant | | undersecretariat nan official -> q1643743 -> political appointee -> beamter -> public office -> professional -> q829989 -> civil servant nan
+roman catholic bishop of stockholm,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic bishop of brownsville,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+assistant to the quorum of the twelve apostles, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of the association for women in mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+capo dei capi,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+convener, | leader of organization -> leader |  | ,,leader of organization -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| leader of organization -> leader | | nan leader of organization -> leader nan
+vice president of the federation of earth,provisional world presidium |  |  | provisional world executive,provisional world presidium,,,,,0,0,no_signal,no_signal,unclassified,,,,provisional world presidium | | | provisional world executive provisional world presidium nan nan
+intelligence agent,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+courier,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of a non-profit organisation,,,,,,,0,0,no_signal,no_signal,unclassified,ngo,,,nan nan nan nan
+acting director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+entomologist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief economist of the world bank, | chief economist -> economist |  | ,,chief economist -> economist,,,,0,0,no_signal,no_signal,unclassified,business,,,| chief economist -> economist | | nan chief economist -> economist nan
+roman catholic archbishop of miami,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+associate director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+antipope,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+darpa director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of orange,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of naiera,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of yale university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+catholic eparch,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+minister-counselor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+dean of belleview college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+commissioner of the dca, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+apostolic vicar of bluefields,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+watch tower society president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of segia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+melkite greek catholic eparch of newton,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic archbishop of suva,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of attalea in pamphylia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic archbishop of agaña,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of stagnum,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+academia sinica, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+national academy of engineering," |  | national academies of sciences, engineering, and medicine | ",,,"national academies of sciences, engineering, and medicine",,,0,0,no_signal,no_signal,unclassified,,,,"| | national academies of sciences, engineering, and medicine | nan nan national academies of sciences, engineering, and medicine"
+international academy of astronautics, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+designated survivor, | official -> public office -> professional |  | ,,official -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> public office -> professional | | nan official -> public office -> professional nan
+chairman of the council of free czechoslovakia,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+general director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of marshall space flight center, | director -> chief manager -> leader of organization |  | marshall space flight center,,director -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> chief manager -> leader of organization | | marshall space flight center nan director -> chief manager -> leader of organization nan
+titular bishop of cursola," | titular bishop -> catholic bishop |  | cursola, titular see",,titular bishop -> catholic bishop,,,,0,0,no_signal,no_signal,unclassified,religious,,,"| titular bishop -> catholic bishop | | cursola, titular see nan titular bishop -> catholic bishop nan"
+chair of the congressional black caucus, |  |  | congressional black caucus,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | congressional black caucus nan nan nan
+broadcaster,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+news presenter,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+announcer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prosecuting attorney of honolulu, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+roman catholic bishop of arusha,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chancellor of the college of william & mary,college of william & mary | honorary chairperson |  | ,college of william & mary,honorary chairperson,,,,0,0,no_signal,no_signal,unclassified,education,,,college of william & mary | honorary chairperson | | college of william & mary honorary chairperson nan
+members of the san francisco board of supervisors, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+fellow of the american association for the advancement of science,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of research at cnrs,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the black caucus of the american library association,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+heather professor of music,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+board of trustees of a foundation,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+stenographer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+museum assistant,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of chulucanas,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the carnegie endowment for international peace,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister without portfolio, | minister -> public office -> senior government officials |  | ministry,,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,| minister -> public office -> senior government officials | | ministry nan minister -> public office -> senior government officials nan || cabinet of israel | minister without portfolio | | cabinet of israel minister without portfolio nan || cabinet of the united kingdom -> government of the united kingdom | minister without portfolio | | cabinet of the united kingdom -> government of the united kingdom minister without portfolio nan
+research scientist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of the courant institute of mathematical sciences,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+major penitentiary,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+trinity college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+roman catholic bishop of juneau,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of ithaca college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+sedevacantist bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+thục line bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+sugihara's jews,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+emeritus bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+eurovision song contest conductor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+nba referee, | basketball official -> referee -> basketball people |  | ,,basketball official -> referee -> basketball people,,,,0,0,no_signal,no_signal,unclassified,,,,| basketball official -> referee -> basketball people | | nan basketball official -> referee -> basketball people nan
+nhl commissioner,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director general of the foreign service,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of reykjavík,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+inspector,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+bishop of comayagua,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+acting president of the quorum of the twelve apostles,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+honorary fellow,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of the national reconnaissance office, | director -> chief manager -> leader of organization |  | national reconnaissance office,,director -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> chief manager -> leader of organization | | national reconnaissance office nan director -> chief manager -> leader of organization nan
+scottish clan chief,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of tyler,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the royal numismatic society,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+general manager, | executive -> managing director -> professional -> manager -> leader of organization -> director |  | ,,executive -> managing director -> professional -> manager -> leader of organization -> director,,,,0,0,no_signal,no_signal,unclassified,,,,| executive -> managing director -> professional -> manager -> leader of organization -> director | | nan executive -> managing director -> professional -> manager -> leader of organization -> director nan || | manager -> person | | nan manager -> person nan
+choizer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of john carroll university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+founder of the christian coalition of america, | founder -> creator |  | christian coalition of america,,founder -> creator,,,,0,0,no_signal,no_signal,unclassified,,,,| founder -> creator | | christian coalition of america nan founder -> creator nan
+dean of harvard law school,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+titular bishop of aguntum,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of nasai,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chief operating officer, | chief officer -> director -> business executive |  | ,,chief officer -> director -> business executive,,,,0,0,no_signal,no_signal,unclassified,,,,| chief officer -> director -> business executive | | nan chief officer -> director -> business executive nan
+tribal chair, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+director of the office of japanese affairs,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chair of the democratic national committee,democratic party -> democratic national committee |  |  | ,democratic party -> democratic national committee,,,,,0,0,no_signal,no_signal,unclassified,,,,democratic party -> democratic national committee | | | democratic party -> democratic national committee nan nan
+senior advisor, | politician -> consultant -> professional -> white-collar worker -> services and sales worker |  | ,,politician -> consultant -> professional -> white-collar worker -> services and sales worker,,,,0,0,no_signal,no_signal,unclassified,,,,| politician -> consultant -> professional -> white-collar worker -> services and sales worker | | nan politician -> consultant -> professional -> white-collar worker -> services and sales worker nan
+president of the american political science association,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+fellow,membership organization | member -> legal person |  | ,membership organization,member -> legal person,,,,0,0,no_signal,no_signal,unclassified,,,,membership organization | member -> legal person | | membership organization member -> legal person nan
+robert f. goheen professor in the humanities,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+founding director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of sasabe,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of the society of vertebrate paleontology,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+cardinal of santa maria degli angeli,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic archbishop of mobile,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+eso’s director general,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+presiding bishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+archpriest of the basilica di santa maria maggiore,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+list of chancellors of the university of houston system, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,education,,,| | | nan nan nan
+primate of the orthodox church in america,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+principal conductor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of interpol,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+rouse ball professor of mathematics,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+titular bishop of scardona,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+bishop of the old catholic church,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+roman catholic bishop of mayagüez,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+managing director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chancellor of the university of kent,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+president of the american mathematical society,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of el paso,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+choir director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prosecuting attorney,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+postdoctoral researcher, | researcher -> non-fiction writer -> academic professional |  | ,,researcher -> non-fiction writer -> academic professional,,,,0,0,no_signal,no_signal,unclassified,education,,,| researcher -> non-fiction writer -> academic professional | | nan researcher -> non-fiction writer -> academic professional nan
+titular bishop of glenndálocha,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+law professor, | university teacher -> legal scholar -> teacher -> academic -> jurist -> scholar |  | ,,university teacher -> legal scholar -> teacher -> academic -> jurist -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,| university teacher -> legal scholar -> teacher -> academic -> jurist -> scholar | | nan university teacher -> legal scholar -> teacher -> academic -> jurist -> scholar nan
+energy czar, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+rectors of the ukrainian free university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+government chief scientific adviser, | chief scientific officer -> consultant -> chief officer -> white-collar worker -> services and sales worker |  | government office for science,,chief scientific officer -> consultant -> chief officer -> white-collar worker -> services and sales worker,,,,0,0,no_signal,no_signal,unclassified,,,,| chief scientific officer -> consultant -> chief officer -> white-collar worker -> services and sales worker | | government office for science nan chief scientific officer -> consultant -> chief officer -> white-collar worker -> services and sales worker nan
+democratic national committee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+committee member,membership organization | member -> legal person |  | ,membership organization,member -> legal person,,,,0,0,no_signal,no_signal,unclassified,,,,membership organization | member -> legal person | | membership organization member -> legal person nan
+scientist emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+researcher,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+finance director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ceo of warner bros.,,,,,,,0,0,no_signal,no_signal,unclassified,business,,,nan nan nan nan
+bishop of the roman catholic diocese of las vegas,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+mashgiach ruchani,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the navajo nation, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+head coach,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of rockefeller university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+territorial prelate,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prior,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular bishop of tragurium,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+intendant,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+trungpa tülku,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+committee member of tejo,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+academy of esperanto,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+collaborator of the bulgarian state security,state security | position in the security service of the prb |  | ,state security,position in the security service of the prb,,,,0,0,no_signal,no_signal,unclassified,,,,state security | position in the security service of the prb | | state security position in the security service of the prb nan
+co-director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+nursing assistant,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate editor,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+poet laureate, | poet -> literary award -> writer -> award -> event |  | ,,poet -> literary award -> writer -> award -> event,,,,0,0,no_signal,no_signal,unclassified,,,,| poet -> literary award -> writer -> award -> event | | nan poet -> literary award -> writer -> award -> event nan
+national governors association, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+titular bishop of fuerteventura,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+godfather,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+list of presidents of the general conference of seventh-day adventists,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+planning commission, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+commissioner-general,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief financial officer, | chief officer -> director -> business executive -> chief manager -> leader of organization |  | ,,chief officer -> director -> business executive -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| chief officer -> director -> business executive -> chief manager -> leader of organization | | nan chief officer -> director -> business executive -> chief manager -> leader of organization nan
+president of the university of toronto,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+director of communications,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+us special coordinator for tibetan issues,the tibetan policy act of 2002: background and implementation |  |  | ,the tibetan policy act of 2002: background and implementation,,,,,0,0,no_signal,no_signal,unclassified,,,,the tibetan policy act of 2002: background and implementation | | | the tibetan policy act of 2002: background and implementation nan nan
+prelate of his holiness,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+congressional staff,employment | employee -> worker -> stakeholder |  | ,employment,employee -> worker -> stakeholder,,,,0,0,no_signal,no_signal,unclassified,,,,employment | employee -> worker -> stakeholder | | employment employee -> worker -> stakeholder nan
+employee,employment -> occupation | worker -> stakeholder |  | ,employment -> occupation,worker -> stakeholder,,,,0,0,no_signal,no_signal,unclassified,,,,employment -> occupation | worker -> stakeholder | | employment -> occupation worker -> stakeholder nan
+senior scientist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairman of the supervisory board,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister of environmental protection administration of the executive yuan,"executive yuan | environment minister |  | ministry of environment, environment ministry",executive yuan,environment minister,,,,0,0,no_signal,no_signal,unclassified,,,,"executive yuan | environment minister | | ministry of environment, environment ministry executive yuan environment minister nan"
+special envoy for eurasian energy,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+alternate member of the central committee of the chinese communist party, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+titular bishop of modruš,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+vicar,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+minister general of the conventuals,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+national academy of sciences,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+national rifle association of america, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+regius professor of divinity,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+deputy managing director, | executive -> director -> general manager -> professional -> manager -> leader of organization -> chief manager -> managing director |  | ,,executive -> director -> general manager -> professional -> manager -> leader of organization -> chief manager -> managing director,,,,0,0,no_signal,no_signal,unclassified,,,,| executive -> director -> general manager -> professional -> manager -> leader of organization -> chief manager -> managing director | | nan executive -> director -> general manager -> professional -> manager -> leader of organization -> chief manager -> managing director nan
+roman catholic bishop of bluefields,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president of smith college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+"president of the division of logic, methodology and philosophy of science and technology",,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of sag-aftra,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief economist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+government commissioner,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+tomah, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+superintendent of documents,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief of disguise,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+rom baro,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+serjeant-at-arms, | official -> public office -> professional |  | ,,official -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> public office -> professional | | nan official -> public office -> professional nan
+regius professor of ocean sciences,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+chairpersons of the crow nation, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+22nd screen actors guild awards, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of grinnell college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+chief technology officer, | chief officer -> director -> business executive |  | ,,chief officer -> director -> business executive,,,,0,0,no_signal,no_signal,unclassified,,,,| chief officer -> director -> business executive | | nan chief officer -> director -> business executive nan
+freeholder, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+managing director of the international monetary fund,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+office of the state architect and engineer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+vice president of the navajo nation, | vice president -> official -> deputy -> officer |  | ,,vice president -> official -> deputy -> officer,,,,0,0,no_signal,no_signal,unclassified,,,,| vice president -> official -> deputy -> officer | | nan vice president -> official -> deputy -> officer nan
+roman catholic bishop of siuna,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+director of the office of public liaison, | director -> chief manager -> leader of organization |  | office of public liaison,,director -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> chief manager -> leader of organization | | office of public liaison nan director -> chief manager -> leader of organization nan
+un special rapporteur on minorities,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+partner, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+intern,internship -> employment -> job training | employee |  | ,internship -> employment -> job training,employee,,,,0,0,no_signal,no_signal,unclassified,,,,internship -> employment -> job training | employee | | internship -> employment -> job training employee nan
+president of the university of chicago,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+program director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the hungarian academy of sciences,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+board of education,educational administrative structure | board of directors -> educational organization |  | ,educational administrative structure,board of directors -> educational organization,,,,0,0,no_signal,no_signal,unclassified,education,,,educational administrative structure | board of directors -> educational organization | | educational administrative structure board of directors -> educational organization nan
+monsignor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+coadjutor archbishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+national coordinator for health information technology,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+volunteer, | worker -> person with an activity -> proto-agent -> person |  | ,,worker -> person with an activity -> proto-agent -> person,,,,0,0,no_signal,no_signal,unclassified,,,,| worker -> person with an activity -> proto-agent -> person | | nan worker -> person with an activity -> proto-agent -> person nan
+president of the population association of america,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+bishop of caguas,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+conservation technician,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+conservator,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+iss expedition commander, | spacecraft commander -> astronaut -> pilot in command -> vessel captain |  | ,,spacecraft commander -> astronaut -> pilot in command -> vessel captain,,,,0,0,no_signal,no_signal,unclassified,,,,| spacecraft commander -> astronaut -> pilot in command -> vessel captain | | nan spacecraft commander -> astronaut -> pilot in command -> vessel captain nan
+manager,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+presidential candidate,presidential election | political candidate |  | ,presidential election,political candidate,,,,0,0,no_signal,no_signal,unclassified,,,,presidential election | political candidate | | presidential election political candidate nan
+witness,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of barnard college,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+cardinal-deacon,college of cardinals -> catholic church hierarchy | cardinal -> prince -> catholic cleric |  | cardinal title,college of cardinals -> catholic church hierarchy,cardinal -> prince -> catholic cleric,,,,0,0,no_signal,no_signal,unclassified,religious,,,college of cardinals -> catholic church hierarchy | cardinal -> prince -> catholic cleric | | cardinal title college of cardinals -> catholic church hierarchy cardinal -> prince -> catholic cleric nan
+prefect of the papal household,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of laredo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+artistic director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chair,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+debian project leader,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+abbot primate of benedictine confederation,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief of the cleveland division of police,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+klaus and mary ann saegebarth endowed professor of chemistry,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+roman catholic archbishop of las vegas,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+titular bishop of ursona,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+bishop of cochin,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+writer, | author -> artist -> penman -> creator |  | ,,author -> artist -> penman -> creator,,,,0,0,no_signal,no_signal,unclassified,,,,| author -> artist -> penman -> creator | | nan author -> artist -> penman -> creator nan
+business executive,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chair of the royal parks,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+senior vice president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+adjunct professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+advisory board member,advisory board -> board of directors | board member -> adviser |  | ,advisory board -> board of directors,board member -> adviser,,,,0,0,no_signal,no_signal,unclassified,,,,advisory board -> board of directors | board member -> adviser | | advisory board -> board of directors board member -> adviser nan
+titular bishop of siccenna,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+director of the chief executive's office, |  |  | office of the chief executive,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | office of the chief executive nan nan nan
+financial secretary,executive council |  |  | financial secretary's office,executive council,,,,,0,0,no_signal,no_signal,unclassified,,,,executive council | | | financial secretary's office executive council nan nan
+"secretary for commerce, industry and technology", |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+managing editor,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+chief science officer of covid response,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+vice-chancellor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+theriogenologist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+marvel comics editor-in-chief,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+chief research officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+dean of exeter,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+"president's council on fitness, sports, and nutrition", |  | office of the assistant secretary for health | ,,,office of the assistant secretary for health,,,0,0,no_signal,no_signal,unclassified,,,,| | office of the assistant secretary for health | nan nan office of the assistant secretary for health
+protonotary apostolic,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ordinary,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+honorary professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+dean of worcester,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+general authority,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+vice-chancellor of the university of oxford,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+senior fellow, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+debian developer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the pontifical ecclesiastical academy,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+apostolic nuncio to east timor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+emacs maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief gnuisance,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+almoner,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+deputy assistant secretary, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+tax collector,officialdom | civil servant -> juridical person -> bureaucrat -> official -> government employee |  | ,officialdom,civil servant -> juridical person -> bureaucrat -> official -> government employee,,,,0,0,no_signal,no_signal,unclassified,,,,officialdom | civil servant -> juridical person -> bureaucrat -> official -> government employee | | officialdom civil servant -> juridical person -> bureaucrat -> official -> government employee nan
+president of the inter-american development bank,,,,,,,0,0,no_signal,no_signal,unclassified,business,,,nan nan nan nan
+vice-president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+fire chief, | firefighter -> worker -> rescuer -> first responder |  | ,,firefighter -> worker -> rescuer -> first responder,,,,0,0,no_signal,no_signal,unclassified,,,,| firefighter -> worker -> rescuer -> first responder | | nan firefighter -> worker -> rescuer -> first responder nan
+roman catholic bishop of fajardo-humacao,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+executive vice president, | vice president -> official -> deputy -> officer |  | ,,vice president -> official -> deputy -> officer,,,,0,0,no_signal,no_signal,unclassified,,,,| vice president -> official -> deputy -> officer | | nan vice president -> official -> deputy -> officer nan
+minister general of order of friars minor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ombudsman, | official -> public office -> professional |  | ,,official -> public office -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| official -> public office -> professional | | nan official -> public office -> professional nan
+gnu rcs maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+gnu autoconf maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+software maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+gzip maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+diffutils maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+senior lecturer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+avalon foundation professorship in humanities,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+state board of education, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+secretary for innovation and technology,executive council |  |  | innovation and technology bureau,executive council,,,,,0,0,no_signal,no_signal,unclassified,,,,executive council | | | innovation and technology bureau executive council nan nan
+minister of negotiations affairs, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+head of negotiations affairs department, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+minister of local government,cabinet of palestine -> palestinian government | minister |  | ministry,cabinet of palestine -> palestinian government,minister,,,,0,0,no_signal,no_signal,unclassified,,,,cabinet of palestine -> palestinian government | minister | | ministry cabinet of palestine -> palestinian government minister nan
+minister of information palestine,"cabinet of palestine -> palestinian government | minister |  | ministry of information (state of palestine), ministry",cabinet of palestine -> palestinian government,minister,,,,0,0,no_signal,no_signal,unclassified,,,,"cabinet of palestine -> palestinian government | minister | | ministry of information (state of palestine), ministry cabinet of palestine -> palestinian government minister nan"
+state board of equalization, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+ceo of bp,,,,,,,0,0,no_signal,no_signal,unclassified,business,,,nan nan nan nan
+president of the pontifical commission for latin america,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+prefect of the dicastery for bishops,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+pope,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+grand chancellor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic bishop of chiclayo,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+cardinal-bishop of albano,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+executive chairperson,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+spokesperson,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+interim director, | director -> chief manager -> leader of organization |  | ,,director -> chief manager -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,,,,| director -> chief manager -> leader of organization | | nan director -> chief manager -> leader of organization nan
+chef de cabinet,public administration -> civil service | public office -> position |  | ,public administration -> civil service,public office -> position,,,,0,0,no_signal,no_signal,unclassified,,,,public administration -> civil service | public office -> position | | public administration -> civil service public office -> position nan
+chief administrative officer, | chief officer -> director -> business executive |  | ,,chief officer -> director -> business executive,,,,0,0,no_signal,no_signal,unclassified,,,,| chief officer -> director -> business executive | | nan chief officer -> director -> business executive nan
+milliman distinguished writer-in-residence,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+secretary general of interpol, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+sterling professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+chief scientific officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic archbishop of anchorage-juneau,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+president emeritus,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of birzeit university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+entrepreneur,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+boris and barbara l. weinstein endowed chair in chemistry,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+public defender, | criminal defense lawyer -> government attorney -> defense attorney -> lawyer -> civil servant |  | ,,criminal defense lawyer -> government attorney -> defense attorney -> lawyer -> civil servant,,,,0,0,no_signal,no_signal,unclassified,law,,,| criminal defense lawyer -> government attorney -> defense attorney -> lawyer -> civil servant | | nan criminal defense lawyer -> government attorney -> defense attorney -> lawyer -> civil servant nan
+proprietor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate member,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+roman catholic metropolitan archbishop,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+systems engineer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special envoy, | diplomat -> statesperson -> official |  | ,,diplomat -> statesperson -> official,,,,0,0,no_signal,no_signal,unclassified,,,,| diplomat -> statesperson -> official | | nan diplomat -> statesperson -> official nan
+reverend,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+heir apparent, | successor to the throne -> heir to the throne |  | ,,successor to the throne -> heir to the throne,,,,0,0,no_signal,no_signal,unclassified,,,,| successor to the throne -> heir to the throne | | nan successor to the throne -> heir to the throne nan
+president of lehigh university,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+teaching fellow,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairperson of the inuit circumpolar council,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister of electrical and water resources,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief strategy officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+company secretary, | profession -> occupation |  | ,,profession -> occupation,,,,0,0,no_signal,no_signal,unclassified,,,,| profession -> occupation | | nan profession -> occupation nan
+member of the board of trustees,board of trustees of a foundation -> board of directors | board member |  | ,board of trustees of a foundation -> board of directors,board member,,,,0,0,no_signal,no_signal,unclassified,,,,board of trustees of a foundation -> board of directors | board member | | board of trustees of a foundation -> board of directors board member nan
+second spouse,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+senior manager,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+titular archbishop of aquileia,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+director of the holy see press office,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+directeur de recherche,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+popular democratic party, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+prorector,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+government of detroit, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of the financial audit commission of zürich,financial audit commission of zürich |  |  | ,financial audit commission of zürich,,,,,0,0,no_signal,no_signal,unclassified,,,,financial audit commission of zürich | | | financial audit commission of zürich nan nan
+iss commander,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief diversity officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+apostolic exarch,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+distinguished professor,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+adjunct faculty member,academia | academic -> scientist -> cadre -> scholar |  | ,academia,academic -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | academic -> scientist -> cadre -> scholar | | academia academic -> scientist -> cadre -> scholar nan
+board member of uea,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of the universal esperanto association,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate chair,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+associate dean,academia | academic -> academic administrator -> scientist -> cadre -> scholar |  | ,academia,academic -> academic administrator -> scientist -> cadre -> scholar,,,,0,0,no_signal,no_signal,unclassified,education,,,academia | academic -> academic administrator -> scientist -> cadre -> scholar | | academia academic -> academic administrator -> scientist -> cadre -> scholar nan
+civil servant,officialdom -> organization -> civil service | juridical person -> bureaucrat -> official -> government employee |  | ,officialdom -> organization -> civil service,juridical person -> bureaucrat -> official -> government employee,,,,0,0,no_signal,no_signal,unclassified,,,,officialdom -> organization -> civil service | juridical person -> bureaucrat -> official -> government employee | | officialdom -> organization -> civil service juridical person -> bureaucrat -> official -> government employee nan
+general en jefe,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+directrice,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+banker,,,,,,,0,0,no_signal,no_signal,unclassified,business,,,nan nan nan nan
+president of icann,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+gperf maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+president of molossia, | president -> head of state -> politician -> ruler |  | state,,president -> head of state -> politician -> ruler,,,,0,0,no_signal,no_signal,unclassified,,,,| president -> head of state -> politician -> ruler | | state nan president -> head of state -> politician -> ruler nan
+seventy,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+shipping agent,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+school cook,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+managing director of the australian broadcasting corporation,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+minister of healthcare,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+professional,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+quarterback,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+bishop of madison,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+ceo of the entertainment software association, | chief executive officer -> chief officer -> leader of organization |  | ,,chief executive officer -> chief officer -> leader of organization,,,,0,0,no_signal,no_signal,unclassified,business,,,| chief executive officer -> chief officer -> leader of organization | | nan chief executive officer -> chief officer -> leader of organization nan
+attorney at law, | jurist -> professional |  | ,,jurist -> professional,,,,0,0,no_signal,no_signal,unclassified,,,,| jurist -> professional | | nan jurist -> professional nan
+prime minister of moldova,cabinet of moldova | prime minister |  | ,cabinet of moldova,prime minister,,,,0,0,no_signal,no_signal,unclassified,,,,cabinet of moldova | prime minister | | cabinet of moldova prime minister nan
+inspector general of the intelligence community,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+team manager,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+project manager,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+vice-president-elect, | -elect |  | ,,-elect,,,,0,0,no_signal,no_signal,unclassified,,,,| -elect | | nan -elect nan
+chief executive officer of chicago public schools, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,business,,,| | | nan nan nan
+chief design officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief innovation officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+art director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief investment officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+managing partner,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+convenor of the non-official members of the executive council, |  |  | executive council,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | executive council nan nan nan
+soloist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+principal dancer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+corps de ballet,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief medical officer, | chief officer -> adviser -> medic -> director -> business executive -> consultant -> health professional |  | ,,chief officer -> adviser -> medic -> director -> business executive -> consultant -> health professional,,,,0,0,no_signal,no_signal,unclassified,,,,| chief officer -> adviser -> medic -> director -> business executive -> consultant -> health professional | | nan chief officer -> adviser -> medic -> director -> business executive -> consultant -> health professional nan
+hialeah, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+president of the puntland, | president -> head of state -> politician -> ruler -> public office -> statesperson -> leader |  | state,,president -> head of state -> politician -> ruler -> public office -> statesperson -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,| president -> head of state -> politician -> ruler -> public office -> statesperson -> leader | | state nan president -> head of state -> politician -> ruler -> public office -> statesperson -> leader nan
+director of national center for immunization and respiratory diseases,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+evansville, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+defender of the bond,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special envoy for hostage affairs,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chair of the wikimedia foundation board of trustees,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+founder's seat,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+non-executive director,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+deputy finance chairman of the republican national committee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+coordinator of the covid-19 response,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+start time,time | point in time -> beginning -> point |  | ,time,point in time -> beginning -> point,,,,0,0,no_signal,no_signal,unclassified,,,,time | point in time -> beginning -> point | | time point in time -> beginning -> point nan
+director of the cybersecurity and infrastructure security agency,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+special rapporteur on the independence of judges and lawyers,,,,,,,0,0,no_signal,no_signal,unclassified,law,,,nan nan nan nan
+chief integration officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+business consultant,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+research assistant, | researcher -> assistant -> non-fiction writer -> academic professional -> worker -> q56260328 |  | ,,researcher -> assistant -> non-fiction writer -> academic professional -> worker -> q56260328,,,,0,0,no_signal,no_signal,unclassified,education,,,| researcher -> assistant -> non-fiction writer -> academic professional -> worker -> q56260328 | | nan researcher -> assistant -> non-fiction writer -> academic professional -> worker -> q56260328 nan
+chief business officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+superior general of the priestly fraternity of st. peter,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+vice president of engineering,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief creative officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief digital officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+ship commander,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+executive officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+business partner,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+coach,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+executive president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+diluwa khutugtu,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+scholarship holder,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+global head of sustainability and inclusive growth, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+angel investor,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+fifa referee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+"gloria steinem endowed chair in media, culture and feminist studies",,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+head of the civil rights division,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+catholicos patriarch of the assyrian church of the east,,,,,,,0,0,no_signal,no_signal,unclassified,religious,,,nan nan nan nan
+chief executive officer of the wikimedia foundation,,,,,,,0,0,no_signal,no_signal,unclassified,business,,,nan nan nan nan
+executive producer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+board chairman, | administrator -> user -> director |  | ,,administrator -> user -> director,,,,0,0,no_signal,no_signal,unclassified,,,,| administrator -> user -> director | | nan administrator -> user -> director nan
+under secretary for commerce and economic development, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+senior enlisted advisor of the space force,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+sub-prefect of forcalquier,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+sub-prefect of vervins,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chairman of the presidential council,state | head of state -> public office -> statesperson -> leader |  | ,state,head of state -> public office -> statesperson -> leader,,,,0,0,no_signal,no_signal,unclassified,,,,state | head of state -> public office -> statesperson -> leader | | state head of state -> public office -> statesperson -> leader nan
+chief brand officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+political campaign staff,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+photographer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+health minister," | minister -> public office -> senior government officials |  | ministry of health, ministry",,minister -> public office -> senior government officials,,,,0,0,no_signal,no_signal,unclassified,,,,"| minister -> public office -> senior government officials | | ministry of health, ministry nan minister -> public office -> senior government officials nan"
+financial analyst,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+member of the state board of equalization,state board of equalization |  |  | ,state board of equalization,,,,,0,0,no_signal,no_signal,unclassified,,,,state board of equalization | | | state board of equalization nan nan
+org-translate maintainer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+head of special projects at the wikimedia foundation,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+editorial assistant,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+pornographic film, | pornography -> mature film -> creative work -> erotic product -> age-targeted film |  | ,,pornography -> mature film -> creative work -> erotic product -> age-targeted film,,,,0,0,no_signal,no_signal,unclassified,,,,| pornography -> mature film -> creative work -> erotic product -> age-targeted film | | nan pornography -> mature film -> creative work -> erotic product -> age-targeted film nan
+director of the national counterterrorism center, |  |  | national counterterrorism center,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | national counterterrorism center nan nan nan
+body man,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+research manager,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+office of american innovation, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+assistant government whip, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+lord commissioner of the treasury,hm treasury |  |  | ,hm treasury,,,,,0,0,no_signal,no_signal,unclassified,,,,hm treasury | | | hm treasury nan nan
+parliamentary private secretary to the prime minister, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+senior counsel,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+chief product officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+student government president,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+venture capitalist,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+academic,,,,,,,0,0,no_signal,no_signal,unclassified,education,,,nan nan nan nan
+republican national committee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+public relations officer,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+the savior's husband,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+patron,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+harbormaster,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+assistant to the secretary for rural development, |  |  | ,,,,,,0,0,no_signal,no_signal,unclassified,,,,| | | nan nan nan
+television presenter,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+executive board,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+mormon missionary,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+yale journal of international affairs,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+cco,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+director of the department of extranormal operations,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+guard,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+educator,school management | educational personnel -> teaching professionals -> worker |  | ,school management,educational personnel -> teaching professionals -> worker,,,,0,0,no_signal,no_signal,unclassified,education,,,school management | educational personnel -> teaching professionals -> worker | | school management educational personnel -> teaching professionals -> worker nan
+social media manager,,,,,,,0,0,no_signal,no_signal,unclassified,media,,,nan nan nan nan
+offensive tackle,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+basketball coach,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+outfielder,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+shooting guard,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+tackle,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+third baseman,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+cavalry scout,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+vice chair of the democratic national committee,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+the author,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan
+jebtsundamba khutuktu,,,,,,,0,0,no_signal,no_signal,unclassified,,,,nan nan nan nan

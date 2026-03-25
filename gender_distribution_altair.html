@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.1.0"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"stroke": "transparent"}, "background": "#fcfbf7", "title": {"font": "Georgia", "fontSize": 18, "fontWeight": 700, "subtitleFont": "Georgia", "subtitleFontSize": 12, "subtitleColor": "#5b5f66", "anchor": "start", "offset": 12}, "axis": {"labelFont": "Georgia", "titleFont": "Georgia", "labelColor": "#2d2f33", "titleColor": "#1f2227", "gridColor": "#e4e1d7", "tickColor": "#b8b3a4", "labelFontSize": 11, "titleFontSize": 12, "titleFontWeight": 600}, "legend": {"labelFont": "Georgia", "titleFont": "Georgia", "labelColor": "#2d2f33", "titleColor": "#1f2227", "labelFontSize": 11, "titleFontSize": 12}, "header": {"labelFont": "Georgia", "titleFont": "Georgia"}, "range": {"category": ["#355070", "#6d597a", "#b56576", "#e56b6f", "#eaac8b", "#2a9d8f", "#264653", "#e9c46a", "#f4a261", "#8ab17d"]}}, "vconcat": [{"layer": [{"mark": {"type": "bar", "cornerRadiusEnd": 3}, "encoding": {"color": {"field": "gender", "legend": null, "type": "nominal"}, "x": {"field": "count", "title": "Number of people", "type": "quantitative"}, "y": {"field": "gender", "sort": ["male", "female", "trans", "non-binary", "other", "unknown"], "title": null, "type": "nominal"}}}, {"mark": {"type": "text", "align": "left", "baseline": "middle", "color": "#2d2f33", "dx": 6, "font": "Georgia", "fontSize": 11}, "encoding": {"text": {"field": "label", "type": "nominal"}, "x": {"field": "count", "type": "quantitative"}, "y": {"field": "gender", "sort": ["male", "female", "trans", "non-binary", "other", "unknown"], "type": "nominal"}}}], "data": {"name": "data-5ac90237bb604315c935e9bfbefcc34a"}, "height": 280, "title": {"text": "Gender Composition of Deduplicated Politician Records", "subtitle": ["Counts and percentages shown directly on bars."]}, "width": 760}, {"data": {"name": "data-ca56f7a6dea90b58d21a1bf58ade7347"}, "mark": {"type": "text", "align": "left", "baseline": "top", "color": "#40444c", "font": "Georgia", "fontSize": 11}, "encoding": {"text": {"field": "note", "type": "nominal"}}, "height": 55, "width": 760}], "spacing": 8, "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json", "datasets": {"data-5ac90237bb604315c935e9bfbefcc34a": [{"gender": "male", "count": 322072, "pct": 79.43, "label": "322,072 (79.4%)"}, {"gender": "female", "count": 82434, "pct": 20.33, "label": "82,434 (20.3%)"}, {"gender": "non-binary", "count": 300, "pct": 0.07, "label": "300 (0.1%)"}, {"gender": "trans", "count": 585, "pct": 0.14, "label": "585 (0.1%)"}, {"gender": "other", "count": 96, "pct": 0.02, "label": "96 (0.0%)"}, {"gender": "unknown", "count": 8, "pct": 0.0, "label": "8 (0.0%)"}], "data-ca56f7a6dea90b58d21a1bf58ade7347": [{"note": "Notes: Categories are normalized from raw Wikidata strings and deduplicated at person-level. Small categories are retained (not collapsed) to preserve representational detail."}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

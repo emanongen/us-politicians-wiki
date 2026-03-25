@@ -1,0 +1,5 @@
+test,variable,p,effect_size,effect_type,p_adj_bh
+local_enrichment_chi2,has_local_level,3.269567156226778e-11,0.02744229948913633,CramersV,3.269567156226778e-11
+state_enrichment_chi2,has_state_level,0.0,0.4030885752128711,CramersV,0.0
+federal_enrichment_chi2,has_federal_level,0.0,0.7282397921868548,CramersV,0.0
+international_enrichment_chi2,has_international_level,6.78784439292111e-140,0.10415795340469533,CramersV,9.05045919056148e-140
