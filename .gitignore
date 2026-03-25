@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files - CSV (large, not tracked)
+*.csv
+births_population_normalized_analysis.csv
+career_transitions.csv
+final_enriched.csv
+final.csv
+full_data.csv
+gender_distribution_altair.csv
+language_composition_altair.csv
+meta_enriched.csv
+meta.csv
+political_classified_clean.csv
+political_data.csv
+politicians_data.csv
+politicians.csv
+population_vs_notables_analysis.csv
+usa_wikipedia_notables.csv
+gender/*.csv
+position/*.csv
+googletrends/*.csv
+
+# JSON files (large, not tracked)
+*.json
+us-states.json
+position_cache.json
+
+# Outputs & exports (large, not tracked)
+*.html
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+_tmp_*.py
+_tmp_*.ipynb
+*.tmp
