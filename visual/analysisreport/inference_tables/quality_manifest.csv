@@ -1,2 +1,0 @@
-timestamp,n_total,n_de,n_en_only,gate_pass,mandatory_controls,federal_delta_pp,chi2_p,cramers_v,high_risk_vars
-2026-03-25T12:33:14.034907+00:00,58438,19146,39292,False,"gov_level, branch",50.92195201688625,0.0,0.5857209435385023,"ethnicGroup, foreign_country, city_name, years_in_politics"

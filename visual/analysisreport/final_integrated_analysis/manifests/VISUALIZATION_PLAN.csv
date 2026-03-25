@@ -1,4 +1,0 @@
-figure_id,title,intent,source_table,chart_type,target_file
-F01,Creation Lag Distribution,Show DE vs EN creation timing gap,tables/integrated_master_person_level.csv,histogram,figures/fig01_creation_lag_hist.png
-F02,Pageviews Ratio by Coverage Group,Compare EN/DE attention asymmetry,tables/integrated_master_person_level.csv,boxplot,figures/fig02_pageviews_ratio_box.png
-F03,EN Centrality vs EN Pageviews,Assess network-attention coupling,tables/network_attention_coupling_base.csv,scatter,figures/fig03_en_pagerank_vs_pageviews.png
