@@ -64,3 +64,9 @@ Thumbs.db
 _tmp_*.py
 _tmp_*.ipynb
 *.tmp
+
+# Explicitly allow these file types
+!*.7z
+!*.pkl
+!*.ipynb
+!*.py
