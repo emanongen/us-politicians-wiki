@@ -12,12 +12,12 @@ from collections import defaultdict
 import json
 
 # Reusing shared query and utility helpers
-from wiki_us import (
+from scripts.wiki_us import (
     query_wikidata,
     process_results,
     label_for_qid,
     qid_from_uri,
-    logger,
+    logger,z
     load_pointer,
     save_pointer,
     BATCH_SIZE,

@@ -13,7 +13,7 @@ import pandas as pd
 from collections import deque
 from typing import Dict, Optional
 
-from wiki_us import (
+from scripts.wiki_us import (
     query_data as query_wikidata,
     parse_results as process_results,
     get_qid as qid_from_uri,
